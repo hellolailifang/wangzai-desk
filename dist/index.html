@@ -282,15 +282,6 @@
   .ct-body img.face{display:block;width:148px;height:148px;object-fit:cover;border-radius:14px;margin:2px auto 8px;background:#eef3f7;box-shadow:0 4px 14px rgba(20,40,60,.14);}
   .ct-body .tags{font-weight:700;color:#1f6f8b;letter-spacing:.3px;}
   .ct-body p{margin:0 0 7px;}
-  /* 企业看点里的「名人故事」按钮 + 弹窗 */
-  .fam-btn{display:inline-block;margin-left:8px;padding:3px 11px;border:none;border-radius:14px;background:linear-gradient(135deg,#ff8a3d,#ff5e62);color:#fff;font-size:13.5px;font-weight:700;cursor:pointer;box-shadow:0 2px 8px rgba(255,94,98,.28);vertical-align:middle;}
-  .fam-btn:hover{filter:brightness(1.05);}
-  .fam-overlay{position:fixed;inset:0;background:rgba(10,25,40,.55);display:flex;align-items:center;justify-content:center;z-index:9999;padding:18px;}
-  .fam-modal{background:var(--card-bg);border-radius:16px;max-width:440px;width:100%;max-height:86vh;overflow:auto;padding:18px 18px 22px;position:relative;box-shadow:0 18px 50px rgba(0,0,0,.3);}
-  .fam-modal .fam-top{font-size:16.5px;font-weight:800;color:#ff5e62;margin-bottom:10px;}
-  .fam-close{position:absolute;top:10px;right:12px;border:none;background:#eef3f7;width:30px;height:30px;border-radius:50%;font-size:16.5px;line-height:1;cursor:pointer;color:#456;}
-  .fam-close:hover{background:#dde7ee;}
-  .fam-modal .ct-block{box-shadow:none;background:#f7fbfd;}
   .ct-body p:last-child{margin-bottom:0;}
   .ct-body ul{margin:0 0 4px;padding-left:20px;}
   .ct-body li{margin:2px 0;}
@@ -430,8 +421,6 @@
   .co-r.turn  > b:first-child{ color:var(--co-turn); }
   .co-r.look  > b:first-child{ color:var(--co-look); }
   .co-r.geo   > b:first-child{ color:var(--co-geo); }
-  .fam-btn{ font-size:13.5px; }
-  .fam-modal .fam-top{ font-size:16.5px; }
 
   @media(max-width:720px){
     .sidebar{display:none;}
@@ -601,14 +590,13 @@ function dayOfYear(d){
   return Math.floor((d-start)/86400000);
 }
 
-/* ============ 模块定义（精简 7 项 + 海贼王角色头像） ============ */
+/* ============ 模块定义（9 项 + 海贼王角色头像；2026-11-16 移除理财知识） ============ */
 const MODULES = [
   {id:'english',  name:'英语学习',     en:'English Learning',     desc:'每日单词·表达', unit:'分钟', img:'assets/garp.webp',  char:'路飞', noCheckin:true},
   {id:'ai',       name:'AI课程',       en:'AI Course',             desc:'一课一练', unit:'课',   img:'assets/sanji.webp', char:'索隆', noCheckin:true},
   {id:'geo',      name:'客户开发',en:'Client Development',desc:'中国企业客户清单', unit:'家', img:'assets/zoro.webp', char:'布鲁克', noCheckin:true},
   {id:'overseas', name:'开发方向',     en:'Dev Direction',         desc:'GEO客户开发方向', unit:'类',  img:'assets/usopp.webp', char:'山治', noCheckin:true},
   {id:'news',     name:'全球新闻热点', en:'Global News',           desc:'今日要闻', unit:'条',   img:'assets/ace.webp',    char:'娜美',  noCheckin:true},
-  {id:'finance',  name:'理财知识',     en:'Finance',                desc:'名人故事·理财', unit:'篇', img:'assets/nami.png',   char:'娜美',  noCheckin:true},
   {id:'social',   name:'社媒内容',     en:'Social Media',           desc:'小红书 · GEO日更', unit:'篇',   img:'assets/luffy.webp',   char:'乔巴', noCheckin:true},
   {id:'diet',     name:'旺仔的饮食',   en:"Wangzai's Diet",        desc:'减脂 · 食物红宝书', unit:'餐',   img:'assets/chopper.webp', char:'罗宾',  noCheckin:true},
   {id:'overview', name:'今日航海总览', en:"Today's Overview",      unit:'',     img:null,                  char:'🧭', noCheckin:true},
@@ -627,7 +615,8 @@ if(!DB.moduleOrder || !DB.moduleOrder.length) DB.moduleOrder = MODULES.map(m=>m.
   const validIds = new Set(MODULES.map(m=>m.id));
   const cur = (DB.moduleOrder||[]).filter(id=>validIds.has(id));
   const missing = MODULES.map(m=>m.id).filter(id=>!cur.includes(id));
-  if(missing.length){
+  // 2026-11-16：删除模块后同步清掉本地顺序里的失效 id，避免拖拽排序把脏数据写回
+  if(missing.length || cur.length !== (DB.moduleOrder||[]).length){
     DB.moduleOrder = cur.concat(missing);
     save(DB);
   }
@@ -1267,25 +1256,6 @@ function todayContent(id){
     </div>`;
 }
 function m_name(id){ const m=MODULES.find(x=>x.id===id); return m?m.name:''; }
-
-/* ============ 名人故事弹窗（嵌入企业模块「看点」） ============ */
-function showFamous(key){
-  const arr = (typeof CONTENT!=='undefined' && CONTENT.finance) ? CONTENT.finance : [];
-  const p = arr.find(x=>x.title===key);
-  if(!p){ alert('未找到该名人资料：'+key); return; }
-  const blocks = (p.blocks||[]).map(b=>`<div class="ct-block"><div class="ct-h">${b.h||''}</div><div class="ct-body">${b.body||''}</div></div>`).join('');
-  const html = `<div class="fam-overlay" id="famOverlay"><div class="fam-modal"><button class="fam-close" onclick="closeFamous()">✕</button><div class="fam-top">📖 名人故事 · ${p.title}</div>${blocks}</div></div>`;
-  const old=document.getElementById('famOverlay'); if(old) old.remove();
-  document.body.insertAdjacentHTML('beforeend', html);
-  const ov=document.getElementById('famOverlay');
-  ov.addEventListener('click',(e)=>{ if(e.target===ov) closeFamous(); });
-  ov.querySelector('.fam-modal').addEventListener('click',(e)=>e.stopPropagation());
-}
-function closeFamous(){ const o=document.getElementById('famOverlay'); if(o) o.remove(); }
-document.addEventListener('click', function(e){
-  const btn = e.target.closest && e.target.closest('.fam-btn');
-  if(btn){ e.preventDefault(); showFamous(btn.getAttribute('data-fp')); }
-});
 
 /* ============ 内容实时更新 ============ */
 function refreshContent(id){
