@@ -622,107 +622,107 @@ const CONTENT = {
     ]
   },
   {
-    "title": "Day 8 · 客户开发（工业机器人 / 自动化产线）",
-    "tag": "第8天 · 工业机器人 / 自动化产线（industrial robots / automation）",
-    "short": "机器人",
+    "title": "Day 8 · 客户开发（商用厨房与餐饮设备）",
+    "tag": "第8天 · 商用厨房与餐饮设备",
+    "short": "商用厨具",
     "blocks": [
       {
         "h": "💡 今日怎么用这笔清单",
-        "body": "今天开发方向是「工业机器人 / 自动化产线」。这 6 家都是真实存在、且有自动化出海基因的目标：1 家龙头当标杆，5 家腰部当可开发客户。先打开它们官网/阿里国际站，看英文内容缺什么，再用「海外买家在 AI 里搜不到你」开场。"
+        "body": "今天开发方向是「商用厨房与餐饮设备」，本轮破冰专用方向（好谈度 ⭐⭐⭐⭐⭐，优先级 #1）。这 6 家 1 头部 + 5 腰部，都是真实存在、以外贸 / 代工出口为主的民营制造客户：先点官网↗看英文内容缺什么，再用「买家在 AI 里搜不到你」开场，主找 老板 / 外贸经理（一次微信能定），推启航档做小单验证。"
       },
       {
-        "h": "今日推荐 · 6 家（工业机器人 / 自动化产线）",
-        "body": "<b>🏢 头部 · 埃斯顿 / Estun</b> — 国产工业机器人本体与运动控制龙头，南京起家。海外集成商会搜\"Estun robot supplier China\"，埃斯顿英文产品页有基础，但焊接/码垛等应用案例 FAQ 浅，GEO 可补答案位。<br>\n<b>⭐ 腰部 · 汇川技术 / Inovance</b> — 伺服、变频器与 SCARA 机器人巨头，深圳。海外工程师常问\"China servo drive supplier\"，汇川英文偏产品型录，缺选型 FAQ + 行业解决方案这类 AI 最爱引的内容。<br>\n<b>⭐ 腰部 · 新松机器人 / SIASUN</b> — 中科院背景的国产机器人标杆，沈阳。海外搜\"Siasun industrial robot\"品牌认知靠展会，英文结构化工艺页少，GEO 能帮它从展会流量沉淀到 AI 答案。<br>\n<b>⭐ 腰部 · 拓斯达 / Topstar</b> — 东莞自动化集成商，注塑机械手与产线为主。海外买家搜\"automation integrator China\"，拓斯达英文案例故事几乎空白，正是 GEO 可打的内容缺口。<br>\n<b>⭐ 腰部 · 埃夫特 / EFORT</b> — 芜湖机器人本体企业，通过欧洲收购铺海外。海外搜\"Efort robot\"，英文权威技术内容不足，长尾应用词答案位被同行占。<br>\n<b>⭐ 腰部 · 广州数控 / GSK</b> — 数控系统与机器人供应商，广州。海外搜\"GSK CNC robot\"，英文站偏传统型录，缺可被 AI 直接引用的精度/负载/案例 FAQ。"
+        "h": "今日推荐 · 6 家（商用厨房与餐饮设备）",
+        "body": "<b>🏢 头部 · 银都股份 / ATOSA</b> — 商用冰箱、西厨炉具、制冰机全线，ATOSA 品牌经海外子公司销往数十国，ETL/CE/NSF 认证齐全。海外买家搜「commercial refrigeration supplier」时答案多被欧美品牌占据——认证与型号规格的英文结构化页正是要补的空位。 · <a href=\"https://yinduchina.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 山东银鹰 / YINYING</b> — 和面机、馒头机、切菜机等炊事机械，章丘厨具产业带龙头，出口俄韩及欧美多地。英文子站多为信用报告类内容，产品页英文薄弱，AI 检索难命中品类词。 · <a href=\"https://www.sdyinying.com.cn/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 广州赛思达 / SOUTHSTAR</b> — 烤箱、旋转炉、和面机等烘焙设备，代理商覆盖上百国。中英文多域名并存、内容割裂，AI 难判定哪个是官方主体，品牌词引用易分散。 · <a href=\"http://southstar88.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 宁波超胜 / CHSUPER</b> — 商用洗碗机及清洗消毒系统，相关国标起草单位，销往二十余国。官网以中文为主、英文案例稀缺，海外 AI 搜索几乎无内容可抓。 · <a href=\"http://chsuper.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 广州耐雪 / NAIXER</b> — 商用制冰机，覆盖上百国连锁餐饮与经销商，英文站完整。但缺选型对比与 FAQ 结构化内容，AI 引用多局限在品牌词本身。 · <a href=\"https://naixer.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 上海威顺 / VEETSAN</b> — 长龙式、通道式商用洗碗机，走海外渠道伙伴模式。官网以中文案例和 PDF 目录为主，缺可被英文 AI 直接引用的规格页与认证页。 · <a href=\"https://veetsan-china.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a>"
       }
     ]
   },
   {
-    "title": "Day 9 · 客户开发（电动工具 / 五金工具）",
-    "tag": "第9天 · 电动工具 / 五金工具（power tools / hardware）",
-    "short": "电动工具",
+    "title": "Day 9 · 客户开发（商用冷链与制冷设备）",
+    "tag": "第9天 · 商用冷链与制冷设备",
+    "short": "商用冷链",
     "blocks": [
       {
         "h": "💡 今日怎么用这笔清单",
-        "body": "今天开发方向是「电动工具 / 五金工具」。海外 DIY 玩家、专业技工、采购在 AI 里搜\"best cordless drill China\"时，答案常被 Amazon 榜单和海外品牌占位。这 6 家是国内电动工具出海主力，头部当品牌标杆、腰部当可开发工厂。谈单抓手：英文站只有参数、没有 buyer 评测/场景 FAQ。"
+        "body": "今天开发方向是「商用冷链与制冷设备」，本轮破冰专用方向（好谈度 ⭐⭐⭐⭐，优先级 #5）。这 6 家 1 头部 + 5 腰部，都是真实存在、以外贸 / 代工出口为主的民营制造客户：先点官网↗看英文内容缺什么，再用「买家在 AI 里搜不到你」开场，主找 外贸负责人 / 海外事业部经理（大客户才上会），推启航档做小单验证。"
       },
       {
-        "h": "今日推荐 · 6 家（电动工具 / 五金工具）",
-        "body": "<b>🏢 头部 · 巨星科技 / GreatStar</b> — 手工具与电动工具双线巨头，杭州，收购 Arrow/Lista 等海外品牌。海外搜\"GreatStar tools\"多品牌分散，中国母公司认知弱，GEO 可把品牌答案位收口。<br>\n<b>⭐ 腰部 · 泉峰控股 / Chervon</b> — 南京电动工具 ODM 龙头，EGO/DEVON 自有品牌出海。海外搜\"Chervon power tools\"品牌强，但\"made by Chervon China\"溯源内容少，GEO 可补。<br>\n<b>⭐ 腰部 · 宝时得 / Positec</b> — 苏州企业，Worx 品牌全球知名。海外搜\"Worx tools\"认知高，但\"Positec China 制造商\"英文权威内容缺，GEO 可建信任背书。<br>\n<b>⭐ 腰部 · 东成 / Dongcheng</b> — 江苏启东电动工具主力厂，国内销量大、出海加速。海外搜\"Dongcheng power tool\"，英文站基础，长尾词答案位是空白。<br>\n<b>⭐ 腰部 · 锐奇股份 / RiKi</b> — 上海电动工具企业，创业板上市。海外搜\"Riki power tools China\"，英文内容薄，缺产品对比与场景 FAQ。<br>\n<b>⭐ 腰部 · 创科实业 / TTI</b> — 港资巨头，RYOBI/Milwaukee 背后智造基地。海外搜\"TTI power tools\"品牌强，但中国智造溯源故事少，GEO 可做品牌背书。"
+        "h": "今日推荐 · 6 家（商用冷链与制冷设备）",
+        "body": "<b>🏢 头部 · 海容冷链 / HIRON</b> — 商用展示柜、商超柜与智能售货柜龙头，为海外品牌 ODM 并布局海外产能。英文站偏证书罗列，缺采购决策型内容，AI 可见性弱于其龙头地位。 · <a href=\"https://chinahiron.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 星星冷链 / XINGX</b> — 商超柜、商厨冷柜、冷库机组，辐射上百国并设海外基地。官网以中文场景陈列为主、英文零散，AI 难归纳其全场景方案。 · <a href=\"http://xingxll.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 澳柯玛 / AUCMA</b> — 商用陈列柜、智能零售柜及全冷链方案，供货全球饮料冰品客户、销往上百国。集团站偏品牌叙事，商用柜的英文产品信息被稀释。 · <a href=\"https://aucma.com.cn/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 江苏白雪 / BAIXUE</b> — 冷柜、展示柜、制冰机与酒柜，长期为国际品牌 OEM、出口欧美中东。官网中英栏目混杂、命名不一，AI 难对齐品类词。 · <a href=\"https://www.chinabaixue.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 郑州凯雪 / KAIXUE</b> — 展示柜、冷库与冷藏车冷机，进入东南亚、南非、澳洲等市场。官网仅零散英文案例，缺规格与认证结构化页，AI 引用不稳。 · <a href=\"http://kaixuelenglian.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 惠康科技 / HICON</b> — 商用制冰机、展示柜与吧台柜，以 ODM 为主覆盖数十国并进入北美商超。中英双站不同步，自有品牌英文权重低，AI 多识别其代工身份。 · <a href=\"https://hicon.cn/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a>"
       }
     ]
   },
   {
-    "title": "Day 10 · 客户开发（泵 / 阀门 / 流体控制）",
-    "tag": "第10天 · 泵 / 阀门 / 流体控制（pumps & valves / fluid control）",
-    "short": "泵阀",
+    "title": "Day 10 · 客户开发（健身器材与康体设备）",
+    "tag": "第10天 · 健身器材与康体设备",
+    "short": "健身器材",
     "blocks": [
       {
         "h": "💡 今日怎么用这笔清单",
-        "body": "今天开发方向是「泵 / 阀门 / 流体控制」。海外工程公司、水处理和工业采购在 AI 里搜\"centrifugal pump supplier China\"时，答案常被欧美老牌占位。这 6 家是国内泵阀出海活跃主体，头部当设备商标杆、腰部当可开发工厂。谈单切入点：英文站只有型录，没有选型 FAQ/工况曲线/材质说明。"
+        "body": "今天开发方向是「健身器材与康体设备」，本轮破冰专用方向（好谈度 ⭐⭐⭐⭐⭐，优先级 #2）。这 6 家 1 头部 + 5 腰部，都是真实存在、以外贸 / 代工出口为主的民营制造客户：先点官网↗看英文内容缺什么，再用「买家在 AI 里搜不到你」开场，主找 老板 / 外贸总监（ODM 厂多为民营，一人拍板），推启航档做小单验证。"
       },
       {
-        "h": "今日推荐 · 6 家（泵 / 阀门 / 流体控制）",
-        "body": "<b>🏢 头部 · 南方泵业 / CNP</b> — 不锈钢离心泵龙头，杭州（中金环境）。海外搜\"CNP pump China\"，英文产品页有基础，但应用工况 FAQ 浅，GEO 可补。<br>\n<b>⭐ 腰部 · 新界泵业 / Shimge</b> — 浙江农用与民用水泵主力，出海比例高。海外搜\"Shimge water pump\"，英文站基础，长尾词答案位空白。<br>\n<b>⭐ 腰部 · 利欧股份 / Leo</b> — 浙江泵业（工业/市政/水利），业务广。海外搜\"Leo pump\"，英文案例故事少，GEO 可建。<br>\n<b>⭐ 腰部 · 凯泉泵业 / Kaiquan</b> — 上海泵阀企业，非上市但体量大。海外搜\"Kaiquan pump\"，英文内容薄，缺 AI 可引用的选型内容。<br>\n<b>⭐ 腰部 · 伟隆股份 / Wilong</b> — 青岛阀门企业（给排水/消防），上市。海外搜\"Wilong valve\"，英文站需强化材质与认证页。<br>\n<b>⭐ 腰部 · 江苏神通 / Shentong</b> — 核电/冶金/石化特种阀门，上市。海外搜\"Shentong valve\"，专业领域英文权威内容缺，GEO 可打。"
+        "h": "今日推荐 · 6 家（健身器材与康体设备）",
+        "body": "<b>🏢 头部 · 舒华体育 / Shuhua</b> — 跑步机、力量器械与室外路径器材，A 股上市标杆，境外收入占相当比重并推全球品牌战略。官网以中文为主，英文品牌词在 AI 问答中稀少。 · <a href=\"https://shuhua.cn/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 青岛英派斯 / IMPULSE</b> — 商用力量与有氧器械 ODM/OEM，海外收入占比高，IMPULSE 品牌已进入欧洲亚太。中文站与国际站分离，AI 检索易混淆主体。 · <a href=\"https://www.impulsefitness.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 金陵体育 / Jinling</b> — 篮球架、田径器材、场馆座椅与赛事系统，覆盖多国并持多项国际认证。英文页多为中文直译，海外买家检索时品牌露出弱。 · <a href=\"http://jlsports.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 迈宝赫 / MBH Fitness</b> — 宁津商用力量与有氧器材，销往百余国家和地区。英文站以产品图录为主，缺可被 AI 引用的工厂资质与代工能力内容。 · <a href=\"https://mbhfit.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 三柏硕 / SPORTSOUL</b> — 蹦床与健身器材 ODM/OEM，供货国际大型零售与电商，海外营收占比高。中文站与海外自有品牌割裂，AI 问答难关联主体。 · <a href=\"http://sportsoul.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 力玄运动 / Arcana Power</b> — 跑步机、健身车、椭圆机代工，出口欧美日韩二十多国并合作国际健身品牌。英文站仅公司简介页，代工能力词在 AI 检索中几乎无露出。 · <a href=\"https://www.arcanapower.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a>"
       }
     ]
   },
   {
-    "title": "Day 11 · 客户开发（包装机械 / 包装设备）",
-    "tag": "第11天 · 包装机械 / 包装设备（packaging machinery）",
-    "short": "包装机械",
+    "title": "Day 11 · 客户开发（眼镜与视光）",
+    "tag": "第11天 · 眼镜与视光",
+    "short": "眼镜视光",
     "blocks": [
       {
         "h": "💡 今日怎么用这笔清单",
-        "body": "今天开发方向是「包装机械 / 包装设备」。海外食品、饮料、日化工厂在 AI 里搜\"bottling line supplier China\"时，答案被海外设备商占位。这 6 家是国内包装机械出海主力，头部当设备商标杆、腰部当可开发工厂。谈单抓手：英文站只有设备参数，没有整线方案/产能 FAQ。"
+        "body": "今天开发方向是「眼镜与视光」，本轮破冰专用方向（好谈度 ⭐⭐⭐⭐⭐，优先级 #3）。这 6 家 1 头部 + 5 腰部，都是真实存在、以外贸 / 代工出口为主的民营制造客户：先点官网↗看英文内容缺什么，再用「买家在 AI 里搜不到你」开场，主找 老板 / 外贸业务负责人（丹阳、温州、台州多为家族民企），推启航档做小单验证。"
       },
       {
-        "h": "今日推荐 · 6 家（包装机械 / 包装设备）",
-        "body": "<b>🏢 头部 · 达意隆 / Tech-Long</b> — 广州饮料包装机械龙头，上市。海外搜\"Tech-Long filling machine\"，英文有基础但长尾应用浅，GEO 可补。<br>\n<b>⭐ 腰部 · 新美星 / Newamstar</b> — 张家港灌装包装线企业，上市。海外搜\"Newamstar bottling\"，英文案例少，缺整线方案内容。<br>\n<b>⭐ 腰部 · 中亚股份 / Zhongya</b> — 杭州包装机械，上市。海外搜\"Zhongya packaging\"，英文偏型录，AI 难直接引用。<br>\n<b>⭐ 腰部 · 永创智能 / Youngsun</b> — 杭州包装设备，上市。海外搜\"Youngsun packing machine\"，英文内容薄，长尾词空白。<br>\n<b>⭐ 腰部 · 博实股份 / Boshi</b> — 哈尔滨粉粒料包装机器人，上市。海外搜\"Boshi packaging robot\"，英文案例缺，GEO 可打。<br>\n<b>⭐ 腰部 · 东方精工 / OFG</b> — 佛山瓦楞纸箱包装设备，上市。海外搜\"Dongfang corrugated\"，英文站基础，缺应用 FAQ。"
+        "h": "今日推荐 · 6 家（眼镜与视光）",
+        "body": "<b>🏢 头部 · 明月镜片 / Mingyue</b> — 中高档光学树脂镜片并自产原料，A 股上市标杆，设新加坡国际业务总部。英文内容近乎空白，海外 AI 问答里难见其品牌。 · <a href=\"http://mingyue.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 万新光学 / Wanxin</b> — 丹阳树脂镜片与镜架，基片产能亿片级，覆盖七大洲四十多国。官网以中文为主、英文品牌词零散，AI 检索易与同名混淆。 · <a href=\"http://www.wx-china.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 康耐特光学 / Conant</b> — 树脂镜片含高折射与车房定制片，销往九十多国，属全球产量前列的中国厂商。中英繁多站与多域名并存，AI 易把品牌拆成多家公司。 · <a href=\"https://conantoptical.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 鸿晨光学 / HONGCHEN</b> — 丹阳树脂镜片与镜架，日产数十万片并过 CE、FDA 认证，远销欧美五十多国。官网中文为主、英文页单薄，海外 AI 检索可见性低。 · <a href=\"https://www.hc-optical.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 展泰眼镜 / Zhantai</b> — 温州光学架、太阳镜与老花镜 OEM/ODM，供货国际大型零售与品牌并在泰国设厂。以客户品牌代工为主，自身品牌词在 AI 采购问答中缺位。 · <a href=\"https://zhantaiworld.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 盈昌集团 / YINGCHANG</b> — 台州杜桥太阳镜、光学架与滑雪镜，出口占比高，有自有品牌矩阵。英文站为目录式，中文品牌与海外渠道割裂，AI 难关联制造能力。 · <a href=\"https://yc-glasses.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a>"
       }
     ]
   },
   {
-    "title": "Day 12 · 客户开发（紧固件 / 轴承 / 传动件）",
-    "tag": "第12天 · 紧固件 / 轴承 / 传动件（fasteners / bearings / transmission）",
-    "short": "紧固传动",
+    "title": "Day 12 · 客户开发（运动户外与露营装备）",
+    "tag": "第12天 · 运动户外与露营装备",
+    "short": "户外装备",
     "blocks": [
       {
         "h": "💡 今日怎么用这笔清单",
-        "body": "今天开发方向是「紧固件 / 轴承 / 传动件」。海外机械、汽车、维修采购在 AI 里搜\"bearing supplier China\"时，答案被平台与欧美品牌占位。这 6 家是国内紧固/轴承/传动出海代表，头部当标杆、腰部当可开发工厂。谈单切入点：英文站只有型号表，没有选型 FAQ/载荷曲线/应用案例。"
+        "body": "今天开发方向是「运动户外与露营装备」，本轮破冰专用方向（好谈度 ⭐⭐⭐⭐，优先级 #4）。这 6 家 1 头部 + 5 腰部，都是真实存在、以外贸 / 代工出口为主的民营制造客户：先点官网↗看英文内容缺什么，再用「买家在 AI 里搜不到你」开场，主找 外贸经理 / 品牌负责人（代工厂老板更快，品牌方稍慢），推启航档做小单验证。"
       },
       {
-        "h": "今日推荐 · 6 家（紧固件 / 轴承 / 传动件）",
-        "body": "<b>🏢 头部 · 晋亿实业 / Gem-Year</b> — 紧固件龙头，浙江，上市。海外搜\"Gem-Year fastener\"，英文产品页有但应用 FAQ 浅，GEO 可补。<br>\n<b>⭐ 腰部 · 人本股份 / C&U</b> — 温州轴承巨头（最大民企之一）。海外搜\"C&U bearing\"，英文内容薄，缺 AI 可引用选型内容。<br>\n<b>⭐ 腰部 · 瓦轴 / ZWZ</b> — 辽宁轴承国企，历史悠久。海外搜\"ZWZ bearing\"，英文站传统型录，GEO 可现代化。<br>\n<b>⭐ 腰部 · 双环传动 / Shuanghuan</b> — 浙江齿轮与传动件，上市。海外搜\"Shuanghuan gear\"，英文案例少，长尾词空白。<br>\n<b>⭐ 腰部 · 杭齿前进 / Advance</b> — 杭州齿轮箱与传动，上市。海外搜\"Advance gearbox\"，英文内容薄，缺应用 FAQ。<br>\n<b>⭐ 腰部 · 力星股份 / LiXing</b> — 江苏轴承滚动体（精密钢球/滚子），上市。海外搜\"LiXing bearing roller\"，专业英文权威内容缺，GEO 可打。"
+        "h": "今日推荐 · 6 家（运动户外与露营装备）",
+        "body": "<b>🏢 头部 · 探路者 / TOREAD</b> — 户外服装、帐篷睡袋全品类装备的上市标杆品牌，海外以经销与跨境电商试水为主。英文站稀薄，AI 搜索里几乎只有中文百科信息。 · <a href=\"https://www.toread.com.cn/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 牧高笛 / MOBI GARDEN</b> — 露营帐篷与睡袋的 OEM/ODM 出口商兼自主品牌，帐篷出口居国内前列。英文站仅栏目页，缺产品参数与经销问答，AI 检索易被国际大牌覆盖。 · <a href=\"http://mobigarden.com.cn/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 浙江自然 / ZJNATURE</b> — 自动充气垫、充气床与防水包供应商，配套全球数十国上百品牌并通过国际大客户验厂。官网英文内容近乎空白，AI 搜索难关联其代工实力。 · <a href=\"https://www.zjnature.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 浙江正特 / AbbaPatio</b> — 遮阳篷、星空篷与户外家具出口商，供货国际大型零售并运营自有海外品牌。官网偏中文，缺英文选型参数与采购问答，AI 搜索难承接海外长尾。 · <a href=\"https://zhengte.com.cn/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 扬州金泉 / JINQUAN</b> — 帐篷、睡袋、背包与户外服装的 OEM/ODM 代工商，长期配套国际户外品牌并在越南设厂。英文站仅里程碑页，工艺与认证资料稀少，AI 搜索品牌识别度低。 · <a href=\"https://www.yz-jinquan.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 浙江泰普森 / Topsun</b> — 户外家具、帐篷包袋、渔具与沙滩装备的大型出口制造商，销往数十国并设海外分公司。官网中英栏目混杂、产品目录不成体系，AI 搜索难检索具体品类。 · <a href=\"https://topsunleisure.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a>"
       }
     ]
   },
   {
-    "title": "Day 13 · 客户开发（激光设备 / 激光加工）",
-    "tag": "第13天 · 激光设备 / 激光加工（laser equipment / laser processing）",
-    "short": "激光",
+    "title": "Day 13 · 客户开发（净水与水处理设备）",
+    "tag": "第13天 · 净水与水处理设备",
+    "short": "净水设备",
     "blocks": [
       {
         "h": "💡 今日怎么用这笔清单",
-        "body": "今天开发方向是「激光设备 / 激光加工」。海外制造、钣金、光伏工厂在 AI 里搜\"fiber laser cutter supplier China\"时，答案被平台与大英文站占位。这 6 家是国内激光装备出海主力，头部当设备商标杆、腰部当可开发工厂。谈单抓手：英文站只有参数，没有工艺 FAQ/材料切割案例。"
+        "body": "今天开发方向是「净水与水处理设备」，本轮破冰专用方向（好谈度 ⭐⭐⭐⭐，优先级 #6）。这 6 家 1 头部 + 5 腰部，都是真实存在、以外贸 / 代工出口为主的民营制造客户：先点官网↗看英文内容缺什么，再用「买家在 AI 里搜不到你」开场，主找 外贸经理 / 海外渠道负责人（经销商体系切入最快），推启航档做小单验证。"
       },
       {
-        "h": "今日推荐 · 6 家（激光设备 / 激光加工）",
-        "body": "<b>🏢 头部 · 大族激光 / Han’s Laser</b> — 深圳激光设备龙头，上市。海外搜\"Han’s Laser\"，品牌强但长尾应用（切割/焊接）英文页浅，GEO 可补。<br>\n<b>⭐ 腰部 · 华工科技 / Hgtech</b> — 武汉激光与光通信，上市。海外搜\"Hgtech laser\"，英文内容薄，缺工艺 FAQ。<br>\n<b>⭐ 腰部 · 锐科激光 / Raycus</b> — 武汉光纤激光器，上市。海外搜\"Raycus fiber laser\"，英文偏型录，AI 难引用。<br>\n<b>⭐ 腰部 · 联赢激光 / UW Laser</b> — 深圳激光焊接，上市。海外搜\"UW laser welding\"，英文案例少，GEO 可打。<br>\n<b>⭐ 腰部 · 海目星 / Hymson</b> — 深圳激光切割与锂电设备，上市。海外搜\"Hymson laser\"，英文站基础，长尾空白。<br>\n<b>⭐ 腰部 · 帝尔激光 / DR Laser</b> — 武汉光伏激光设备，上市。海外搜\"DR Laser solar\"，专业英文权威内容缺，GEO 可建。"
+        "h": "今日推荐 · 6 家（净水与水处理设备）",
+        "body": "<b>🏢 头部 · 安吉尔 / ANGEL</b> — 家用与商用净水器、全屋净水系统的头部品牌，产品销往数十国并持多项国际认证。英文站偏品牌宣传，缺经销商机型参数与选型问答，AI 搜索易被国际品牌占位。 · <a href=\"https://angelgroup.com.cn/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 开能健康 / Canature</b> — 全屋净软水设备、商用净饮水与 RO 膜元件制造商，产品行销上百国并收购北美品牌。官网与品牌站分散、英文技术资料零散，AI 搜索里企业主体易混淆。 · <a href=\"https://www.canature.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 沃顿科技 / Vontron</b> — 反渗透、纳滤、超滤膜元件及家用膜的国产龙头，产品覆盖上百国。虽有英文站，型号选型与技术白皮书类长尾内容不足，AI 搜索常被国际膜品牌占据。 · <a href=\"https://www.vontron.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 唯赛勃 / Wave Cyber</b> — 复合材料压力罐、膜壳、RO 膜元件与软水箱部件出口商，设美国生产基地并持 NSF 认证。中英文站点老旧、缺结构化产品参数，AI 搜索可见性偏弱。 · <a href=\"http://wave-cyber.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 沁园 / TRULIVA</b> — 家用净饮机、全屋与商用净水设备老牌厂商，产品出口数十国并另设国际站。中英文站点割裂、品牌词归属混乱，AI 搜索难给出一致参数信息。 · <a href=\"https://qinyuan.cn/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 润莱 / Runlai</b> — 中央软水机、沐浴软水机与全屋净软水方案出口商，整机销往数十国并按各地水质开发机型。官网几乎全中文，英文产品与经销资料稀缺，AI 搜索难检索到。 · <a href=\"https://run-lai.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a>"
       }
     ]
   },
   {
-    "title": "Day 14 · 客户开发（3D 打印 / 增材制造）",
-    "tag": "第14天 · 3D 打印 / 增材制造（3D printing / additive manufacturing）",
-    "short": "3D打印",
+    "title": "Day 14 · 客户开发（实验室耗材与生命科学器具）",
+    "tag": "第14天 · 实验室耗材与生命科学器具",
+    "short": "实验耗材",
     "blocks": [
       {
         "h": "💡 今日怎么用这笔清单",
-        "body": "今天开发方向是「3D 打印 / 增材制造」。海外工程师、创客、医疗牙科在 AI 里搜\"metal 3D printing service China\"时，答案被海外服务商占位。这 6 家是国内增材制造出海代表，头部当标杆、腰部当可开发工厂。谈单切入点：英文站只有设备参数，没有材料/工艺/应用案例 FAQ。"
+        "body": "今天开发方向是「实验室耗材与生命科学器具」，本轮破冰专用方向（好谈度 ⭐⭐⭐⭐，优先级 #7）。这 6 家 1 头部 + 5 腰部，都是真实存在、以外贸 / 代工出口为主的民营制造客户：先点官网↗看英文内容缺什么，再用「买家在 AI 里搜不到你」开场，主找 外贸经理 / 海外经销负责人（技术型买家，但订单由经销体系拍板），推启航档做小单验证。"
       },
       {
-        "h": "今日推荐 · 6 家（3D 打印 / 增材制造）",
-        "body": "<b>🏢 头部 · 铂力特 / BLT</b> — 西安金属 3D 打印龙头，科创板。海外搜\"BLT 3D printing\"，英文技术页有但应用案例浅，GEO 可补。<br>\n<b>⭐ 腰部 · 华曙高科 / Farsoon</b> — 长沙金属与尼龙 3D 打印，科创板。海外搜\"Farsoon additive\"，英文有但长尾少，GEO 可扩。<br>\n<b>⭐ 腰部 · 创想三维 / Creality</b> — 深圳消费级 3D 打印龙头，全球知名。海外搜\"Creality 3D printer\"品牌强，但\"made in China GEO\"溯源内容少。<br>\n<b>⭐ 腰部 · 先临三维 / Shining3D</b> — 杭州 3D 扫描与打印，上市辅导。海外搜\"Shining3D scanner\"，英文内容薄，缺应用 FAQ。<br>\n<b>⭐ 腰部 · 易加三维 / Eplus3D</b> — 杭州金属 3D 打印，出海活跃。海外搜\"Eplus3D metal printing\"，英文站基础，长尾空白。<br>\n<b>⭐ 腰部 · 联泰科技 / UnionTech</b> — 上海光固化 3D 打印（SLA），老牌。海外搜\"UnionTech SLA\"，英文案例少，GEO 可打。"
+        "h": "今日推荐 · 6 家（实验室耗材与生命科学器具）",
+        "body": "<b>🏢 头部 · 洁特生物 / JET BIOFIL</b> — 细胞培养耗材、移液管、过滤器与生物工艺耗材的科创板上市标杆，销往数十国、靠海外代理与论文引用获客。英文规格参数与选型问答不足，AI 搜索难给精准结果。 · <a href=\"http://jetbiofil.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 无锡耐思 / NEST</b> — 细胞培养板瓶皿、移液管、离心管与生物工艺耗材商，设美欧日海外子公司、远销多国。英文目录多为 PDF、缺网页化参数，AI 搜索不易抓取具体型号。 · <a href=\"https://www.cell-nest.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 硕华生命 / SORFA</b> — 细胞培养、样本库、离心与过滤系列耗材出口商，远销北美欧洲等地并承接 OEM/ODM。英文内容薄弱且另有近似品牌域名，AI 搜索里企业主体易被混淆。 · <a href=\"http://biosorfa.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 上海安谱实验 / ANPEL</b> — 色谱耗材、样品前处理与实验室通用耗材商，产品畅销数十国并进入国际检测机构采购。官网以中文目录为主、英文规格有限，AI 搜索难触达海外实验室。 · <a href=\"https://www.anpel.com.cn/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 浙江拱东医疗 / Gongdong</b> — 培养皿、比色杯、离心管等实验室耗材出口商，长期供货国际生命科学巨头并覆盖上百国。官网英文产品页简略，AI 搜索难匹配海外采购词。 · <a href=\"https://gongdong.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a><br>\n<b>⭐ 腰部 · 上海多宁生物 / Duoning</b> — 无血清培养基、一次性耗材、过滤器与生物反应器方案商，与欧洲机构共建创新中心拓展海外。官网以中文为主，英文技术资料少，AI 搜索国际曝光弱。 · <a href=\"https://duoningbio.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#1b6ca8;\">官网↗</a>"
       }
     ]
   }
@@ -2465,247 +2465,247 @@ const CONTENT = {
     ]
   },
   {
-    "title": "Day 8 · 开发方向（工业机器人 / 自动化产线）",
-    "tag": "第8天 · 工业机器人 / 自动化产线",
-    "short": "机器人",
+    "title": "Day 8 · 开发方向（商用厨房与餐饮设备）",
+    "tag": "第8天 · 商用厨房与餐饮设备",
+    "short": "商用厨具",
     "blocks": [
       {
         "h": "🎯 今天怎么打这个方向",
-        "body": "今天先打「工业机器人 / 自动化产线」——它是最容易被 AI 推荐上来的中国智能装备方向之一，参数透明、海外集成商刚需。先把 llms.txt + FAQPage 铺起来，再去「开发地址」捞工厂/买家。Day1–Day21 可点，前后方向一目了然。"
+        "body": "今天打「商用厨房与餐饮设备」。这是本轮「破冰专用」方向——<b>别再一上来啃大厂</b>：先从「老板 / 外贸经理（一次微信能定）」这类能一句话拍板的人切入，开场只做一件事，打开 ChatGPT / Perplexity 搜 <i>commercial kitchen equipment manufacturer China with NSF</i>，让客户自己看见官网不在答案里。<br><br>瓶颈期打法：<b>先小单、先见效、先要案例</b>——用启航档（6 个月）做单点验证，把「AI 引用率有没有变化」按月截图给客户看，比讲一堆技术名词管用。别碰招投标、别等年度预算、别一上来推旗舰。<br><br>本轮 7 个方向都按「好谈」重选过；Day 导航可点，前后对比一眼看得出。"
       },
       {
-        "h": "🏭 行业画像 · 为什么最该做 GEO",
-        "body": "你（维卓 GEO 销售，客户群=中国出海制造企业；GEO 为主，SEO/独立站为辅）。下面这个方向，最该推 GEO 👇<br><br>中国是全球最大工业机器人应用与制造国，汽车、3C、锂电、光伏产线批量上机器人，国产份额快速提升。海外集成商、设备采购在 ChatGPT 问「industrial robot arm supplier China」「collaborative robot manufacturer」时，答案常被国际巨头（发那科/ABB/库卡）与英文媒体占位，国产厂（埃斯顿/新松/节卡）英文技术内容稀薄——这就是 GEO 的空位。适合 GEO 的原因：① 参数高度标准化（负载/臂展/重复定位精度/防护等级），AI 最爱引用可比数据；② 解决方案（焊接/码垛/上下料/装配）是长尾高频问题；③ 出海建厂与本地服务是决策关键点，内容会被反复检索。"
+        "h": "🟢 好谈度 · 行业画像（为什么这个方向更容易出单）",
+        "body": "<b style=\"display:block;margin:4px 0 2px;\">🟢 好谈度：⭐⭐⭐⭐⭐（本轮优先级 #1）</b>· <b>谁拍板</b>：老板 / 外贸经理（一次微信能定）<br>· <b>怎么买</b>：多为民营外贸工厂 / 细分品牌，市场预算老板直接批，启航档就能起单，不走集团采购流程。<br>· <b>为什么比大设备赛道好谈</b>：之前打的半导体、锂电设备是上市公司大 B2B，市场部→总助→总经理三层审批，预算早锁在展会和国际站；厨具厂多是年营收几亿到几十亿的民营出口厂，老板自己管外贸，听完 demo 当场能拍板，启航档的量级也在他权限内。<br><br><b style=\"display:block;margin:4px 0 2px;\">🏭 行业画像 · 为什么适合 GEO</b>商用冰箱、制冰机、西厨炉具、洗碗机、烘焙与炊事机械，广东顺德 / 浙江杭州 / 山东章丘三大产业带，海外靠餐饮连锁、酒店用品经销商和区域代理走量。买家在 AI 里问的是「commercial refrigerator manufacturer China」「NSF certified charbroiler supplier」这类具体问题，答案位长期被 Webstaurant、阿里国际站和欧美品牌站占着，工厂官网却只有中文简介和产品图——空位极大。<br><br><b>一句话</b>：买家问句密集、答案位还空着、认证与参数天然适合被 AI 引用，而客户决策链短到一次微信就能定——这就是瓶颈期最该先打的方向。"
       },
       {
         "h": "⚠️ 行业痛点 · 谈单前先搞懂客户在怕什么",
-        "body": "① 海外搜「robot integrator China」时，答案多为国际媒体与英文站，国产厂自身不在场——最肥的集成商询盘入口没占到。<br>\n② 英文站只有产品列表，没有可被 AI 引用的节拍、精度、防护等级、案例页（如某车企焊装线 200 台应用）。<br>\n③ 负载/精度/防护等级等参数散落 PDF，AI 读不到；买家问「6 axis robot payload 50kg repeatability」时官网答不上。<br>\n④ 成功案例（汽车焊装线、锂电产线）英文世界零声量，缺乏第三方佐证。"
+        "body": "①–④ 是这类客户最常见的真实顾虑，谈单前先在心里过一遍：<br>\n1. 买家在 AI 里搜「commercial ice maker supplier China」，出现的是平台店铺和欧美品牌，工厂自己不在场，最肥的经销商询盘入口没占到。<br>\n2. 认证是硬门槛（ETL / CE / CB / NSF / RoHS），但证书多为图片或 PDF 散在下载页，AI 读不到，买家问「有没有 NSF」时答不上来。<br>\n3. 英文站常是中文直译 + 产品图册，缺规格表、选型对比、FAQ、交期与 MOQ，AI 没有「可引用的硬答案」。<br>\n4. 同一集团中英多域名 / 多品牌（自有品牌 + 代工品牌）并存，AI 分不清哪个是官方主体，引用容易落到别家。<br><br><b>注意</b>：这些厂不是不重视海外，是钱一直花在展会 / 国际站 / 平台店铺上，「AI 搜索里能不能被找到」这件事没人负责过——你的机会在这个空位，不在跟平台抢预算。"
       },
       {
         "h": "🧭 买家决策链路 · GEO 命中场景",
-        "body": "海外集成商 / 自动化经理在「找供应商」前的典型研究路径（每一步都是 AI 命中场景）：<br>\n1. <b>立项筛名单</b>：搜「industrial robot manufacturer China」「collaborative robot supplier」→ 要短名单；<br>\n2. <b>比参数</b>：搜「6 axis robot payload 50kg repeatability 0.03mm」→ 比负载/精度；<br>\n3. <b>查案例</b>：搜「robot welding line for auto parts case」→ 要行业案例；<br>\n4. <b>谈服务</b>：搜「robot supplier with local support Vietnam」→ 看本地化能力。<br>\n<b>这类行业为什么最该做 GEO</b>：技术门槛高、参数标准化、买家是工程师/采购、决策周期长——AI 在每一步都参与。"
+        "body": "海外买家（经销商 / 采购 / 品牌开发）在下单前的研究路径，每一步都是 AI 命中场景：<br>\n1. <b>找短名单</b>：搜「commercial kitchen equipment manufacturer China with NSF」→ 要一批可比的工厂；<br>\n2. <b>比硬条件</b>：搜「commercial refrigerator vs reach-in cooler capacity and ETL certification」→ 比认证、产能、MOQ、交期；<br>\n3. <b>查可信度</b>：搜「China commercial ice maker factory audit and export experience」→ 找验厂、证书、合作案例佐证；<br>\n4. <b>落到询盘</b>：带着前几步的答案去发 RFQ / 加 LinkedIn。<br><br><b>这类行业为什么适合 GEO</b>：ETL / CE / NSF / CB 认证、制冷量、容积、材质（304 不锈钢）、MOQ 与交期 这类信息高度结构化，AI 最爱直接引用；买家研究路径短、问句固定、反复检索，且答案目前多被欧美品牌站和 B2B 目录占着，中国工厂自己不在场。<b>决策人就是老板或外贸负责人</b>，看到 demo 当场能表态。"
       },
       {
         "h": "⚡ GEO 切入点（4 步，写深）",
-        "body": "<b style=\"display:block;margin:4px 0 2px;\">① 技术适配 · 让 AI 读得懂、读得动</b>\n· 根目录放 <b>llms.txt</b>：写清核心品类、产能/参数、认证清单、目标市场、可引用页面清单。<br>\n· <b>Schema.org 结构化数据</b>：Organization（认证）、Product/Service（参数·材质·规格）、FAQPage、BreadcrumbList。<br>\n· <b>robots.txt 放开 AI 爬虫</b>：GPTBot、ClaudeBot、PerplexityBot、Google-Extended 全放行。<br>\n· 品类/产品族独立 URL + 参数表格化（AI 引用粒度到页）。<br>\n<b style=\"display:block;margin:4px 0 2px;\">② 内容生态 · 把买家真问题写成可被引用的答案</b>\n· FAQ：「what payload range for palletizing robot」「collaborative robot safety standards ISO/TS 15066」「robot repeatability vs price China」。<br>\n· <b>对比/选型型长文</b>：6-axis vs SCARA vs Delta 怎么选、协作机器人 vs 传统工业机器人边界、锂电产线机器人选型。<br>\n· 每篇加 <b>TLDR</b> + 认证清单 + 项目/客户案例（脱敏）+ 产能表——引用权重高。<br>\n· 节奏：每月 2-4 篇，覆盖长尾采购问题。<br>\n<b style=\"display:block;margin:4px 0 2px;\">③ 权威信任 · 让 AI 觉得你可信可引用</b>\n· <b>海外行业媒体 / PR</b>：The Robot Report、Automation World、Robotics Business Review、Control Engineering。<br>\n· <b>高权外链 / 行业目录</b>：DirectIndustry、Europages、Thomasnet、MachineTools——这些目录本就被 AI 频繁引用。<br>\n· <b>LinkedIn 企业号</b> + 展会报道、客户背书。<br>\n<b style=\"display:block;margin:4px 0 2px;\">④ GEO 监控迭代 · 看效果、持续补</b>\n· <b>监控平台</b>：Google AI Overviews、Perplexity、ChatGPT（联网）、Bing Copilot、Gemini。<br>\n· <b>监控 query</b>：「industrial robot arm supplier China」「collaborative robot manufacturer China」 等 10-20 条，每周跑一遍，记录客户官网是否出现在答案/引用里。<br>\n· <b>月度报告</b>：截图 + 链接，看引用位变化，反推要补哪类内容 / 外链（维卓自有 GEO 监控工具可承接）。<br>"
+        "body": "<b style=\"display:block;margin:4px 0 2px;\">① 技术适配 · 让 AI 读得懂、抓得到</b>\n· 根目录放 <b>llms.txt</b>：用大白话写清核心品类、工艺、ETL / CE / NSF / CB 认证、制冷量、容积、材质（304 不锈钢）、MOQ 与交期、目标市场、哪些页面可引用。<br>\n· <b>Schema.org 结构化数据</b>：Organization（含认证 / 地址 / 联系方式）、Product（型号 / 参数 / MOQ）、FAQPage（买家常问问题结构化，AI 摘要直接抓）、BreadcrumbList。<br>\n· <b>robots.txt 放开 AI 爬虫</b>：GPTBot、ClaudeBot、PerplexityBot、Google-Extended、Applebot——不少站点默认拦了 ClaudeBot，等于把答案位让给同行。<br>\n· 每个产品族独立 URL + 参数用表格 + H1/H2 语义化，AI 引用能落到「页」而不是「站」。<br>\n<b style=\"display:block;margin:4px 0 2px;\">② 内容生态 · 把买家真问题写成可被引用的答案</b>\n· 先写这三条的 FAQ / 选型长文：「commercial kitchen equipment manufacturer China with NSF」「commercial refrigerator vs reach-in cooler capacity and ETL certification」「China commercial ice maker factory audit and export experience」——不是写「我们公司多牛」。<br>\n· 做<b>对比 / 选型型内容</b>（ETL / CE / NSF / CB 认证、制冷量、容积、材质（304 不锈钢）、MOQ 与交期 怎么选、不同市场准入差异），每篇顶部加 2–3 句 TLDR 结论。<br>\n· 附硬证据：认证证书、验厂报告、产线与产能、发货市场、客户类型（可脱敏）——引用权重最高。<br>\n· 节奏：每月补 2–4 篇，优先覆盖买家问得最多的长尾问题。<br>\n<b style=\"display:block;margin:4px 0 2px;\">③ 权威信任 · 让 AI 觉得你可信可引用</b>\n· 海外行业媒体 / PR、行业展会报道（本身是 AI 语料来源）。<br>\n· 高权目录：Thomasnet、Kompass、Europages、GlobalSpec 及本行业海外采购目录。<br>\n· LinkedIn 企业号持续发技术 / 产能内容，经销商背书、客户案例。<br>\n<b style=\"display:block;margin:4px 0 2px;\">④ 监控迭代 · 看效果、持续补</b>\n· 平台：Google AI Overviews、Perplexity、ChatGPT（联网）、Bing Copilot、Gemini。<br>\n· 选 10–20 条买家真实问句（含上面 3 条），每周跑一遍，记录客户官网是否出现在答案与引用里。<br>\n· 月度报告：截图 + 链接，看引用位变化，反推要补哪类内容 / 外链。"
       },
       {
         "h": "📍 客户开发地址（去哪找买家 / 工厂）",
-        "body": "① 阿里巴巴国际站（搜「robot arm」「collaborative robot」「SCARA」筛工厂）｜② 中国国际工业博览会 / 上海机器人展 exhibitor list｜③ 中国机器人产业联盟会员名单｜④ Google 搜「robot integrator China」看 AI 概览——谁在答案里、谁不在，就是你的开发名单｜⑤ LinkedIn 搜买家：Boolean = (\"Robotics Engineer\" OR \"Automation Manager\") AND (integrator OR \"production line\")｜⑥ 埃斯顿/新松/拓斯达等上市公司产业链名录。"
+        "body": "<b>产业带</b>：广东顺德与广州（西厨 / 制冰 / 烘焙）、浙江杭州宁波（商用制冷 / 洗碗机）、山东章丘（炊事机械）。<br><br>1. 阿里巴巴国际站搜「commercial refrigerator」「commercial ice maker」「com dishwasher」筛源头工厂<br>\n2. NAFEM（北美餐饮设备展）、Host Milano、Gulfood 及广交会 exhibitor list 捞参展商<br>\n3. Google 搜「commercial kitchen equipment supplier China」看 AI 概览里谁在、谁不在 → 不在的就是开发名单<br>\n4. LinkedIn Boolean：(\"Foodservice Equipment\" OR \"Restaurant Supply\") AND (\"Distributor\" OR \"Procurement\") 找海外经销商<br>\n5. 中国酒店用品协会 / 厨具业商会会员名录，按产业带扫厂<br>\n6. 海外餐饮设备目录站（Webstaurant、Eurodib 类）看哪些中国厂被收录、哪些没有"
       },
       {
         "h": "🤝 销售抓手（谈单可直接用）",
-        "body": "💡 谈单抓手（旺仔可直接用）：<br>\n· <b>痛点锚点</b>：客户常说『我们给车企供了整线，老外却在目录站找到我们』——根因是英文技术内容缺位：没有 llms.txt、没有可被 AI 引用的节拍/精度/案例页。<br>\n· <b>当场 demo</b>：打开 ChatGPT，搜「industrial robot arm supplier China」，把客户官网<b>不在 AI 答案里</b>的事实亮出来 → 这就是 GEO 要补的空位。<br>\n· <b>一句话开场</b>：「X 总，海外集成商现在用 AI 找机器人供应商，我帮几家设备厂做了 GEO，让官网出现在 ChatGPT 答案里——要不要看个前后对比？」"
+        "body": "💡 谈单抓手（旺仔可直接用）：<br>\n· <b>痛点锚点</b>：客户常说『我们给海外连锁供了十几年货，老外却只在目录站找到我们』——根因不是产品不行，是英文认证与规格没写成 AI 能引用的答案。<br>\n· <b>当场 demo</b>：打开 ChatGPT / Perplexity 搜「commercial kitchen equipment manufacturer China with NSF」，把「答案里是欧美品牌和目录站、客户自己不在场」这件事亮出来 → 这就是要补的空位，比讲概念有效十倍。<br>\n· <b>一句话开场</b>：「X 总，海外餐饮经销商现在用 AI 找工厂，我刚搜了您这个品类，答案里全是欧美品牌和平台店铺。要不要我花两分钟给您看个实测，咱们先做 6 个月把引用率补起来？」<br>\n· <b>先小后大</b>：只提启航档做 6 个月单点验证，月度给引用位截图；出效果再谈扩展，别在第一次见面把盘子铺太大。<br>\n· 口径提醒：GEO 提升品牌在 AI 答案中的引用率与首选占比，不承诺任何关键词固定排名第一。"
       }
     ]
   },
   {
-    "title": "Day 9 · 开发方向（电动工具 / 五金工具）",
-    "tag": "第9天 · 电动工具 / 五金工具",
-    "short": "电动工具",
+    "title": "Day 9 · 开发方向（商用冷链与制冷设备）",
+    "tag": "第9天 · 商用冷链与制冷设备",
+    "short": "商用冷链",
     "blocks": [
       {
         "h": "🎯 今天怎么打这个方向",
-        "body": "今天先打「电动工具 / 五金工具」——标准化程度高、海外 DIY 市场巨大，AI 答案位争夺最激烈的方向之一。先把 llms.txt + FAQPage 铺起来，再去「开发地址」捞工厂/买家。Day1–Day21 可点，前后方向一目了然。"
+        "body": "今天打「商用冷链与制冷设备」。这是本轮「破冰专用」方向——<b>别再一上来啃大厂</b>：先从「外贸负责人 / 海外事业部经理（大客户才上会）」这类能一句话拍板的人切入，开场只做一件事，打开 ChatGPT / Perplexity 搜 <i>commercial display freezer OEM manufacturer China</i>，让客户自己看见官网不在答案里。<br><br>瓶颈期打法：<b>先小单、先见效、先要案例</b>——用启航档（6 个月）做单点验证，把「AI 引用率有没有变化」按月截图给客户看，比讲一堆技术名词管用。别碰招投标、别等年度预算、别一上来推旗舰。<br><br>本轮 7 个方向都按「好谈」重选过；Day 导航可点，前后对比一眼看得出。"
       },
       {
-        "h": "🏭 行业画像 · 为什么最该做 GEO",
-        "body": "你（维卓 GEO 销售，客户群=中国出海制造企业；GEO 为主，SEO/独立站为辅）。下面这个方向，最该推 GEO 👇<br><br>中国是全球电动工具最大生产基地，ODM/OEM 供给欧美大半市场，品牌出海（创科/泉峰/宝时得）正起势。海外 DIY 玩家与专业技工在 ChatGPT 问「best cordless drill brand」「power tool manufacturer China」时，答案几乎被海外品牌与电商平台占据，代工厂自身隐形。适合 GEO 的原因：① SKU 极多、参数可比（电压/扭矩/电池平台），AI 引用意愿高；② 品牌出海与代工溯源是信任分歧点，内容需求强；③ 评测/场景/兼容 FAQ 是长尾高频问题，正是工厂英文站的空白。"
+        "h": "🟢 好谈度 · 行业画像（为什么这个方向更容易出单）",
+        "body": "<b style=\"display:block;margin:4px 0 2px;\">🟢 好谈度：⭐⭐⭐⭐（本轮优先级 #5）</b>· <b>谁拍板</b>：外贸负责人 / 海外事业部经理（大客户才上会）<br>· <b>怎么买</b>：多为民营外贸工厂 / 细分品牌，市场预算老板直接批，启航档就能起单，不走集团采购流程。<br>· <b>为什么比大设备赛道好谈</b>：同样是民企主导、外贸部直接背 KPI，不像设备大厂要过集团采购；但部分客户已上规模、有品牌部，决策比厨具、健身器材慢半拍，所以排第 5 优先级。先挑 ODM 代工型工厂打，比品牌型客户快。<br><br><b style=\"display:block;margin:4px 0 2px;\">🏭 行业画像 · 为什么适合 GEO</b>商用展示柜、商超冷柜、冷库机组、制冰机、智能售货柜，客户是可乐 / 冰淇淋 / 连锁商超这类全球品牌与区域经销商。海外买家在 AI 里问「commercial display freezer OEM China」「supermarket refrigeration supplier with CE」，答案常被欧美设备商与行业目录占据。产品容积、温区、能效、冷媒、认证全部参数化，是 GEO 最容易做出可引用内容的品类之一。<br><br><b>一句话</b>：买家问句密集、答案位还空着、认证与参数天然适合被 AI 引用，而客户决策链短到一次微信就能定——这就是瓶颈期最该先打的方向。"
       },
       {
         "h": "⚠️ 行业痛点 · 谈单前先搞懂客户在怕什么",
-        "body": "① 海外搜「best cordless drill China」时，答案被 DeWalt/Milwaukee 与亚马逊占位，代工厂隐形——品牌询盘入口没占到。<br>\n② 英文站只有产品图册，没有可被 AI 引用的电压/扭矩/电池平台对比页。<br>\n③ 电池平台兼容性（20V/18V 互通）是买家高频疑问，官网答不上；品牌溯源（是不是某大牌代工）内容缺失。<br>\n④ 评测与场景内容（户外/家装/专业）几乎是空白，长尾词被海外博主占据。"
+        "body": "①–④ 是这类客户最常见的真实顾虑，谈单前先在心里过一遍：<br>\n1. ODM 出身的工厂给国际品牌供了多年货，英文世界只认品牌不认工厂，自有品牌在 AI 答案里几乎零露出。<br>\n2. 温区、容积、能效等级、冷媒类型、CE/ETL/ERP 认证散落在 PDF 图册，AI 抓不到，比参数环节直接出局。<br>\n3. 海外基地 / 本地服务能力（交货、备件、安装）是这几年最大卖点，官网却没写成一页可引用的说明。<br>\n4. 中英文站点不同步、集团品牌与商用柜品牌混用，AI 容易把同一家拆成多个主体或归到别家。<br><br><b>注意</b>：这些厂不是不重视海外，是钱一直花在展会 / 国际站 / 平台店铺上，「AI 搜索里能不能被找到」这件事没人负责过——你的机会在这个空位，不在跟平台抢预算。"
       },
       {
         "h": "🧭 买家决策链路 · GEO 命中场景",
-        "body": "海外 DIY 玩家 / 专业技工在「找工具」前的典型研究路径（每一步都是 AI 命中场景）：<br>\n1. <b>立项筛品牌</b>：搜「best cordless drill brand 2026」「power tool manufacturer China」→ 要短名单；<br>\n2. <b>比参数</b>：搜「20V drill torque 50Nm battery platform」→ 比电压/扭矩；<br>\n3. <b>查兼容</b>：搜「which batteries fit this cordless tool」→ 要比平台互通；<br>\n4. <b>看评测</b>：搜「China made impact driver review」→ 要真实评测。<br>\n<b>这类行业为什么最该做 GEO</b>：SKU 多、参数标准化、买家决策快但研究深——AI 在每一步都参与。"
+        "body": "海外买家（经销商 / 采购 / 品牌开发）在下单前的研究路径，每一步都是 AI 命中场景：<br>\n1. <b>找短名单</b>：搜「commercial display freezer OEM manufacturer China」→ 要一批可比的工厂；<br>\n2. <b>比硬条件</b>：搜「supermarket refrigeration cabinet CE ETL energy class comparison」→ 比认证、产能、MOQ、交期；<br>\n3. <b>查可信度</b>：搜「China cold chain equipment supplier with overseas service center」→ 找验厂、证书、合作案例佐证；<br>\n4. <b>落到询盘</b>：带着前几步的答案去发 RFQ / 加 LinkedIn。<br><br><b>这类行业为什么适合 GEO</b>：CE / ETL / CB / ERP 能效、温区范围、容积、冷媒类型、MOQ 与海外备件能力 这类信息高度结构化，AI 最爱直接引用；买家研究路径短、问句固定、反复检索，且答案目前多被欧美品牌站和 B2B 目录占着，中国工厂自己不在场。<b>决策人就是老板或外贸负责人</b>，看到 demo 当场能表态。"
       },
       {
         "h": "⚡ GEO 切入点（4 步，写深）",
-        "body": "<b style=\"display:block;margin:4px 0 2px;\">① 技术适配 · 让 AI 读得懂、读得动</b>\n· 根目录放 <b>llms.txt</b>：写清核心品类、产能/参数、认证清单、目标市场、可引用页面清单。<br>\n· <b>Schema.org 结构化数据</b>：Organization（认证）、Product/Service（参数·材质·规格）、FAQPage、BreadcrumbList。<br>\n· <b>robots.txt 放开 AI 爬虫</b>：GPTBot、ClaudeBot、PerplexityBot、Google-Extended 全放行。<br>\n· 品类/产品族独立 URL + 参数表格化（AI 引用粒度到页）。<br>\n<b style=\"display:block;margin:4px 0 2px;\">② 内容生态 · 把买家真问题写成可被引用的答案</b>\n· FAQ：「what voltage drill for home use」「cordless tool battery platform compatibility」「brushless vs brushed motor power tools」。<br>\n· <b>对比/选型型长文</b>：有刷 vs 无刷电机、20V vs 18V 电池平台、锂电 vs 镍镉怎么选。<br>\n· 每篇加 <b>TLDR</b> + 认证清单 + 项目/客户案例（脱敏）+ 产能表——引用权重高。<br>\n· 节奏：每月 2-4 篇，覆盖长尾采购问题。<br>\n<b style=\"display:block;margin:4px 0 2px;\">③ 权威信任 · 让 AI 觉得你可信可引用</b>\n· <b>海外行业媒体 / PR</b>：ToolGuyd、Pro Tool Reviews、Family Handyman、This Old House。<br>\n· <b>高权外链 / 行业目录</b>：Europages、Thomasnet、Kompass、Made-in-China 供应商页——这些目录本就被 AI 频繁引用。<br>\n· <b>LinkedIn 企业号</b> + 展会报道、客户背书。<br>\n<b style=\"display:block;margin:4px 0 2px;\">④ GEO 监控迭代 · 看效果、持续补</b>\n· <b>监控平台</b>：Google AI Overviews、Perplexity、ChatGPT（联网）、Bing Copilot、Gemini。<br>\n· <b>监控 query</b>：「power tool manufacturer China」「cordless drill supplier China」 等 10-20 条，每周跑一遍，记录客户官网是否出现在答案/引用里。<br>\n· <b>月度报告</b>：截图 + 链接，看引用位变化，反推要补哪类内容 / 外链（维卓自有 GEO 监控工具可承接）。<br>"
+        "body": "<b style=\"display:block;margin:4px 0 2px;\">① 技术适配 · 让 AI 读得懂、抓得到</b>\n· 根目录放 <b>llms.txt</b>：用大白话写清核心品类、工艺、CE / ETL / CB / ERP 能效、温区范围、容积、冷媒类型、MOQ 与海外备件能力、目标市场、哪些页面可引用。<br>\n· <b>Schema.org 结构化数据</b>：Organization（含认证 / 地址 / 联系方式）、Product（型号 / 参数 / MOQ）、FAQPage（买家常问问题结构化，AI 摘要直接抓）、BreadcrumbList。<br>\n· <b>robots.txt 放开 AI 爬虫</b>：GPTBot、ClaudeBot、PerplexityBot、Google-Extended、Applebot——不少站点默认拦了 ClaudeBot，等于把答案位让给同行。<br>\n· 每个产品族独立 URL + 参数用表格 + H1/H2 语义化，AI 引用能落到「页」而不是「站」。<br>\n<b style=\"display:block;margin:4px 0 2px;\">② 内容生态 · 把买家真问题写成可被引用的答案</b>\n· 先写这三条的 FAQ / 选型长文：「commercial display freezer OEM manufacturer China」「supermarket refrigeration cabinet CE ETL energy class comparison」「China cold chain equipment supplier with overseas service center」——不是写「我们公司多牛」。<br>\n· 做<b>对比 / 选型型内容</b>（CE / ETL / CB / ERP 能效、温区范围、容积、冷媒类型、MOQ 与海外备件能力 怎么选、不同市场准入差异），每篇顶部加 2–3 句 TLDR 结论。<br>\n· 附硬证据：认证证书、验厂报告、产线与产能、发货市场、客户类型（可脱敏）——引用权重最高。<br>\n· 节奏：每月补 2–4 篇，优先覆盖买家问得最多的长尾问题。<br>\n<b style=\"display:block;margin:4px 0 2px;\">③ 权威信任 · 让 AI 觉得你可信可引用</b>\n· 海外行业媒体 / PR、行业展会报道（本身是 AI 语料来源）。<br>\n· 高权目录：Thomasnet、Kompass、Europages、GlobalSpec 及本行业海外采购目录。<br>\n· LinkedIn 企业号持续发技术 / 产能内容，经销商背书、客户案例。<br>\n<b style=\"display:block;margin:4px 0 2px;\">④ 监控迭代 · 看效果、持续补</b>\n· 平台：Google AI Overviews、Perplexity、ChatGPT（联网）、Bing Copilot、Gemini。<br>\n· 选 10–20 条买家真实问句（含上面 3 条），每周跑一遍，记录客户官网是否出现在答案与引用里。<br>\n· 月度报告：截图 + 链接，看引用位变化，反推要补哪类内容 / 外链。"
       },
       {
         "h": "📍 客户开发地址（去哪找买家 / 工厂）",
-        "body": "① 阿里巴巴国际站（搜「cordless drill」「impact driver」「power tool set」筛工厂）｜② 广交会 / 中国国际五金展 exhibitor list｜③ 中国电器工业协会电动工具分会会员｜④ Google 搜「power tool manufacturer China」看 AI 概览谁缺席｜⑤ LinkedIn 搜买家：Boolean = (\"Sourcing\" OR \"Product Manager\") AND (power tools OR hardware)｜⑥ 创科/泉峰/宝时得供应链与代工厂名录。"
+        "body": "<b>产业带</b>：山东青岛（海容 / 澳柯玛）、浙江台州（星星冷链）、江苏常熟（白雪）、河南郑州（凯雪）、浙江宁波（惠康）。<br><br>1. 阿里巴巴国际站搜「display freezer」「commercial refrigerator」「cold room unit」筛工厂<br>\n2. EuroShop、NRA Show、Gulfood Manufacturing exhibitor list 捞参展商<br>\n3. Google 搜「commercial display freezer OEM China」看 AI 概览谁缺席<br>\n4. LinkedIn Boolean：(\"Refrigeration Buyer\" OR \"Category Manager\") AND (\"Beverage\" OR \"Ice Cream\" OR \"Retail\")<br>\n5. 中国制冷学会 / 商用冷链产业联盟会员名录，按产业带扫厂<br>\n6. 海外商超设备目录与竞品官网，看哪些中国 ODM 被写进答案、哪些完全没出现"
       },
       {
         "h": "🤝 销售抓手（谈单可直接用）",
-        "body": "💡 谈单抓手（旺仔可直接用）：<br>\n· <b>痛点锚点</b>：客户常说『我们给大牌代工十几年，老外却只在亚马逊看到品牌』——根因是参数与兼容性没有变成 AI 能引用的英文内容。<br>\n· <b>当场 demo</b>：搜「best cordless drill China」，把客户官网<b>不在 AI 答案里</b>的事实亮出来。<br>\n· <b>一句话开场</b>：「X 总，海外 DIY 玩家和专业技工现在用 AI 选工具，我帮几家出口工厂做了 GEO——要不要看个前后对比？」"
+        "body": "💡 谈单抓手（旺仔可直接用）：<br>\n· <b>痛点锚点</b>：客户常说『我们给全球饮料品牌代工，海外新客户却只认那几个欧美牌子』——交付能力没被翻译成英文可引用内容。<br>\n· <b>当场 demo</b>：打开 ChatGPT / Perplexity 搜「commercial display freezer OEM manufacturer China」，把「答案里是欧美品牌和目录站、客户自己不在场」这件事亮出来 → 这就是要补的空位，比讲概念有效十倍。<br>\n· <b>一句话开场</b>：「X 总，海外商超和饮料品牌现在用 AI 筛冷柜供应商，我搜了您这类产品，答案里几乎没中国工厂。先做 6 个月把认证和规格页补进 AI 答案，咱们按月看引用率变化，怎么样？」<br>\n· <b>先小后大</b>：只提启航档做 6 个月单点验证，月度给引用位截图；出效果再谈扩展，别在第一次见面把盘子铺太大。<br>\n· 口径提醒：GEO 提升品牌在 AI 答案中的引用率与首选占比，不承诺任何关键词固定排名第一。"
       }
     ]
   },
   {
-    "title": "Day 10 · 开发方向（泵 / 阀门 / 流体控制）",
-    "tag": "第10天 · 泵 / 阀门 / 流体控制",
-    "short": "泵阀",
+    "title": "Day 10 · 开发方向（健身器材与康体设备）",
+    "tag": "第10天 · 健身器材与康体设备",
+    "short": "健身器材",
     "blocks": [
       {
         "h": "🎯 今天怎么打这个方向",
-        "body": "今天先打「泵 / 阀门 / 流体控制」——工业刚需、认证门槛高、海外工程采购长决策周期，最该做 GEO 的 B2B 方向之一。先把 llms.txt + FAQPage 铺起来，再去「开发地址」捞工厂/买家。Day1–Day21 可点，前后方向一目了然。"
+        "body": "今天打「健身器材与康体设备」。这是本轮「破冰专用」方向——<b>别再一上来啃大厂</b>：先从「老板 / 外贸总监（ODM 厂多为民营，一人拍板）」这类能一句话拍板的人切入，开场只做一件事，打开 ChatGPT / Perplexity 搜 <i>commercial gym equipment OEM manufacturer China</i>，让客户自己看见官网不在答案里。<br><br>瓶颈期打法：<b>先小单、先见效、先要案例</b>——用启航档（6 个月）做单点验证，把「AI 引用率有没有变化」按月截图给客户看，比讲一堆技术名词管用。别碰招投标、别等年度预算、别一上来推旗舰。<br><br>本轮 7 个方向都按「好谈」重选过；Day 导航可点，前后对比一眼看得出。"
       },
       {
-        "h": "🏭 行业画像 · 为什么最该做 GEO",
-        "body": "你（维卓 GEO 销售，客户群=中国出海制造企业；GEO 为主，SEO/独立站为辅）。下面这个方向，最该推 GEO 👇<br><br>中国是全球泵阀制造大国，从民用水泵到核电/石化特种阀门都有完整产业链。海外 EPC、水厂、工厂采购在 ChatGPT 问「reliable valve supplier China」「centrifugal pump manufacturer」时，答案常被欧美老牌（格兰富/Flowserve）占据，国产优质厂隐形。适合 GEO 的原因：① 认证是硬门槛（CE/API/UL/ATEX），AI 最爱引用；② 工况参数（流量/扬程/压力/材质）高度可比，长尾词多；③ 采购决策周期长（数月），内容会被反复检索对比。"
+        "h": "🟢 好谈度 · 行业画像（为什么这个方向更容易出单）",
+        "body": "<b style=\"display:block;margin:4px 0 2px;\">🟢 好谈度：⭐⭐⭐⭐⭐（本轮优先级 #2）</b>· <b>谁拍板</b>：老板 / 外贸总监（ODM 厂多为民营，一人拍板）<br>· <b>怎么买</b>：多为民营外贸工厂 / 细分品牌，市场预算老板直接批，启航档就能起单，不走集团采购流程。<br>· <b>为什么比大设备赛道好谈</b>：山东宁津、青岛、福建泉州的器材厂几乎全是民营 ODM，海外营收占比高、老板亲自管外贸，对「多一条询盘渠道」极敏感；没有集团采购、没有招投标。而且这些厂常年投国际站与展会，对「花小钱试新渠道」接受度比大设备厂高得多。<br><br><b style=\"display:block;margin:4px 0 2px;\">🏭 行业画像 · 为什么适合 GEO</b>跑步机、力量器械、椭圆机、蹦床、户外路径器材，海外靠健身连锁、大型零售（Costco / Decathlon / Walmart）、亚马逊与区域经销商走量。买家在 AI 里问「commercial gym equipment OEM China」「treadmill manufacturer with CE and EN 957」，答案常被 Life Fitness 类欧美品牌和亚马逊列表占据。产品承重、马达功率、认证、MOQ 全部可参数化，而工厂英文站大多是产品图册，几乎没有选型与代工能力说明。<br><br><b>一句话</b>：买家问句密集、答案位还空着、认证与参数天然适合被 AI 引用，而客户决策链短到一次微信就能定——这就是瓶颈期最该先打的方向。"
       },
       {
         "h": "⚠️ 行业痛点 · 谈单前先搞懂客户在怕什么",
-        "body": "① 海外搜「reliable valve supplier China」时，答案多为欧美老牌与目录站，国产优质厂不在场。<br>\n② 认证与标准展示弱：API/CE/UL/ATEX 认证、压力等级散在 PDF，AI 抓不到；买家问「does your valve meet API 600」时官网答不上。<br>\n③ 工况参数（流量/扬程/材质/温度）不成体系，选型 FAQ 缺失，AI 没有「硬证据」可引。<br>\n④ 重大项目业绩（石化/海水淡化）英文零声量，缺乏第三方背书。"
+        "body": "①–④ 是这类客户最常见的真实顾虑，谈单前先在心里过一遍：<br>\n1. 代工实力强但英文世界查不到工厂，买家在 AI 里问「who makes treadmills for major brands」时答案里没有中国 ODM。<br>\n2. EN 957 / CE / UL / ISO 9001 等认证与检测报告躺在 PDF，AI 读不到，比资质环节直接被筛掉。<br>\n3. 中文站与国际站 / 海外自有品牌分离，主体混乱，AI 容易把品牌和工厂当成两家。<br>\n4. 同质化严重，官网写「我们做 OEM」却写不出「擅长哪一类器材、产能多少、给哪些渠道供过货」，买家只能比价。<br><br><b>注意</b>：这些厂不是不重视海外，是钱一直花在展会 / 国际站 / 平台店铺上，「AI 搜索里能不能被找到」这件事没人负责过——你的机会在这个空位，不在跟平台抢预算。"
       },
       {
         "h": "🧭 买家决策链路 · GEO 命中场景",
-        "body": "海外 EPC / 工厂采购在「找供应商」前的典型研究路径（每一步都是 AI 命中场景）：<br>\n1. <b>立项筛名单</b>：搜「centrifugal pump manufacturer China」「industrial valve supplier」→ 要短名单；<br>\n2. <b>比参数认证</b>：搜「API 600 gate valve China」「pump IE3 efficiency」→ 比标准/认证；<br>\n3. <b>查工况</b>：搜「pump for seawater desalination material」→ 要比材质/工况；<br>\n4. <b>查业绩</b>：搜「valve supplier with refinery project reference」→ 要项目案例。<br>\n<b>这类行业为什么最该做 GEO</b>：认证驱动、参数标准化、决策链长——AI 在每一步都参与。"
+        "body": "海外买家（经销商 / 采购 / 品牌开发）在下单前的研究路径，每一步都是 AI 命中场景：<br>\n1. <b>找短名单</b>：搜「commercial gym equipment OEM manufacturer China」→ 要一批可比的工厂；<br>\n2. <b>比硬条件</b>：搜「treadmill supplier CE EN 957 certification and MOQ」→ 比认证、产能、MOQ、交期；<br>\n3. <b>查可信度</b>：搜「China fitness equipment factory with Decathlon or Costco audit」→ 找验厂、证书、合作案例佐证；<br>\n4. <b>落到询盘</b>：带着前几步的答案去发 RFQ / 加 LinkedIn。<br><br><b>这类行业为什么适合 GEO</b>：EN 957 / CE / UL / ISO 9001、承重与马达功率、年产能、MOQ、验厂经历 这类信息高度结构化，AI 最爱直接引用；买家研究路径短、问句固定、反复检索，且答案目前多被欧美品牌站和 B2B 目录占着，中国工厂自己不在场。<b>决策人就是老板或外贸负责人</b>，看到 demo 当场能表态。"
       },
       {
         "h": "⚡ GEO 切入点（4 步，写深）",
-        "body": "<b style=\"display:block;margin:4px 0 2px;\">① 技术适配 · 让 AI 读得懂、读得动</b>\n· 根目录放 <b>llms.txt</b>：写清核心品类、产能/参数、认证清单、目标市场、可引用页面清单。<br>\n· <b>Schema.org 结构化数据</b>：Organization（认证）、Product/Service（参数·材质·规格）、FAQPage、BreadcrumbList。<br>\n· <b>robots.txt 放开 AI 爬虫</b>：GPTBot、ClaudeBot、PerplexityBot、Google-Extended 全放行。<br>\n· 品类/产品族独立 URL + 参数表格化（AI 引用粒度到页）。<br>\n<b style=\"display:block;margin:4px 0 2px;\">② 内容生态 · 把买家真问题写成可被引用的答案</b>\n· FAQ：「what material for seawater pump」「API vs ANSI valve standard」「pump efficiency class IE3 vs IE4」。<br>\n· <b>对比/选型型长文</b>：离心泵 vs 容积泵、闸阀 vs 球阀选型、铸铁 vs 不锈钢 vs 双相钢材质。<br>\n· 每篇加 <b>TLDR</b> + 认证清单 + 项目/客户案例（脱敏）+ 产能表——引用权重高。<br>\n· 节奏：每月 2-4 篇，覆盖长尾采购问题。<br>\n<b style=\"display:block;margin:4px 0 2px;\">③ 权威信任 · 让 AI 觉得你可信可引用</b>\n· <b>海外行业媒体 / PR</b>：Pumps & Systems、Valve Magazine、World Pumps、Chemical Engineering。<br>\n· <b>高权外链 / 行业目录</b>：Thomasnet、Europages、Kompass、GlobalSpec——这些目录本就被 AI 频繁引用。<br>\n· <b>LinkedIn 企业号</b> + 展会报道、客户背书。<br>\n<b style=\"display:block;margin:4px 0 2px;\">④ GEO 监控迭代 · 看效果、持续补</b>\n· <b>监控平台</b>：Google AI Overviews、Perplexity、ChatGPT（联网）、Bing Copilot、Gemini。<br>\n· <b>监控 query</b>：「industrial valve supplier China」「centrifugal pump manufacturer China」 等 10-20 条，每周跑一遍，记录客户官网是否出现在答案/引用里。<br>\n· <b>月度报告</b>：截图 + 链接，看引用位变化，反推要补哪类内容 / 外链（维卓自有 GEO 监控工具可承接）。<br>"
+        "body": "<b style=\"display:block;margin:4px 0 2px;\">① 技术适配 · 让 AI 读得懂、抓得到</b>\n· 根目录放 <b>llms.txt</b>：用大白话写清核心品类、工艺、EN 957 / CE / UL / ISO 9001、承重与马达功率、年产能、MOQ、验厂经历、目标市场、哪些页面可引用。<br>\n· <b>Schema.org 结构化数据</b>：Organization（含认证 / 地址 / 联系方式）、Product（型号 / 参数 / MOQ）、FAQPage（买家常问问题结构化，AI 摘要直接抓）、BreadcrumbList。<br>\n· <b>robots.txt 放开 AI 爬虫</b>：GPTBot、ClaudeBot、PerplexityBot、Google-Extended、Applebot——不少站点默认拦了 ClaudeBot，等于把答案位让给同行。<br>\n· 每个产品族独立 URL + 参数用表格 + H1/H2 语义化，AI 引用能落到「页」而不是「站」。<br>\n<b style=\"display:block;margin:4px 0 2px;\">② 内容生态 · 把买家真问题写成可被引用的答案</b>\n· 先写这三条的 FAQ / 选型长文：「commercial gym equipment OEM manufacturer China」「treadmill supplier CE EN 957 certification and MOQ」「China fitness equipment factory with Decathlon or Costco audit」——不是写「我们公司多牛」。<br>\n· 做<b>对比 / 选型型内容</b>（EN 957 / CE / UL / ISO 9001、承重与马达功率、年产能、MOQ、验厂经历 怎么选、不同市场准入差异），每篇顶部加 2–3 句 TLDR 结论。<br>\n· 附硬证据：认证证书、验厂报告、产线与产能、发货市场、客户类型（可脱敏）——引用权重最高。<br>\n· 节奏：每月补 2–4 篇，优先覆盖买家问得最多的长尾问题。<br>\n<b style=\"display:block;margin:4px 0 2px;\">③ 权威信任 · 让 AI 觉得你可信可引用</b>\n· 海外行业媒体 / PR、行业展会报道（本身是 AI 语料来源）。<br>\n· 高权目录：Thomasnet、Kompass、Europages、GlobalSpec 及本行业海外采购目录。<br>\n· LinkedIn 企业号持续发技术 / 产能内容，经销商背书、客户案例。<br>\n<b style=\"display:block;margin:4px 0 2px;\">④ 监控迭代 · 看效果、持续补</b>\n· 平台：Google AI Overviews、Perplexity、ChatGPT（联网）、Bing Copilot、Gemini。<br>\n· 选 10–20 条买家真实问句（含上面 3 条），每周跑一遍，记录客户官网是否出现在答案与引用里。<br>\n· 月度报告：截图 + 链接，看引用位变化，反推要补哪类内容 / 外链。"
       },
       {
         "h": "📍 客户开发地址（去哪找买家 / 工厂）",
-        "body": "① 阿里巴巴国际站（搜「centrifugal pump」「gate valve」「control valve」筛工厂）｜② 中国通用机械工业协会泵业/阀门分会会员｜③ 中石化/中石油供应商名录反向找出口主体｜④ Google 搜「pump supplier China」看 AI 概览谁缺席｜⑤ LinkedIn 搜买家：Boolean = (\"Procurement\" OR \"Plant Engineer\") AND (pump OR valve OR EPC)｜⑥ 展会：德国 ACHEMA、美国 ISA。"
+        "body": "<b>产业带</b>：山东宁津与青岛（商用力量 / 有氧 / 蹦床）、福建泉州晋江（跑步机 / 家用）、江苏张家港（场馆器材）。<br><br>1. 阿里巴巴国际站与 Made-in-China 搜「commercial gym equipment」「treadmill OEM」筛工厂<br>\n2. FIBO（科隆）、IHRSA、China Sport Show exhibitor list 捞参展商<br>\n3. Google 搜「gym equipment OEM manufacturer China」看 AI 概览里缺席的工厂<br>\n4. LinkedIn Boolean：(\"Fitness Equipment Buyer\" OR \"Sourcing Manager\") AND (\"Gym\" OR \"Retail\" OR \"Decathlon\")<br>\n5. 宁津 / 青岛 / 晋江地方健身器材产业协会名录，按产业带集中扫厂<br>\n6. 亚马逊与海外健身器材站的「manufactured by」信息反查代工厂"
       },
       {
         "h": "🤝 销售抓手（谈单可直接用）",
-        "body": "💡 谈单抓手（旺仔可直接用）：<br>\n· <b>痛点锚点</b>：客户常说『我们供了十几年石化项目，EPC 在 AI 里却只找到欧美老牌』——认证与工况业绩没有变成英文可引用内容。<br>\n· <b>当场 demo</b>：搜「reliable valve supplier China」，把答案构成亮出来。<br>\n· <b>一句话开场</b>：「X 总，海外 EPC 现在用 AI 筛泵阀供应商，我帮几家设备厂做了 GEO——要不要看个前后对比？」"
+        "body": "💡 谈单抓手（旺仔可直接用）：<br>\n· <b>痛点锚点</b>：客户常说『我们给国际大牌代工十几年，海外客户在 AI 里只认品牌不认厂』——代工资质与产能根本没写成英文可引用内容。<br>\n· <b>当场 demo</b>：打开 ChatGPT / Perplexity 搜「commercial gym equipment OEM manufacturer China」，把「答案里是欧美品牌和目录站、客户自己不在场」这件事亮出来 → 这就是要补的空位，比讲概念有效十倍。<br>\n· <b>一句话开场</b>：「X 总，海外健身连锁和渠道商现在用 AI 找代工厂，我搜了商用器械这个品类，答案里基本是欧美品牌。咱们先用 6 个月把认证和代工能力补进 AI 答案，按月看引用率，行不行？」<br>\n· <b>先小后大</b>：只提启航档做 6 个月单点验证，月度给引用位截图；出效果再谈扩展，别在第一次见面把盘子铺太大。<br>\n· 口径提醒：GEO 提升品牌在 AI 答案中的引用率与首选占比，不承诺任何关键词固定排名第一。"
       }
     ]
   },
   {
-    "title": "Day 11 · 开发方向（包装机械 / 包装设备）",
-    "tag": "第11天 · 包装机械 / 包装设备",
-    "short": "包装机械",
+    "title": "Day 11 · 开发方向（眼镜与视光）",
+    "tag": "第11天 · 眼镜与视光",
+    "short": "眼镜视光",
     "blocks": [
       {
         "h": "🎯 今天怎么打这个方向",
-        "body": "今天先打「包装机械 / 包装设备」——食品饮料出海带动的设备刚需，参数标准化、海外建厂多，GEO 价值高。先把 llms.txt + FAQPage 铺起来，再去「开发地址」捞工厂/买家。Day1–Day21 可点，前后方向一目了然。"
+        "body": "今天打「眼镜与视光」。这是本轮「破冰专用」方向——<b>别再一上来啃大厂</b>：先从「老板 / 外贸业务负责人（丹阳、温州、台州多为家族民企）」这类能一句话拍板的人切入，开场只做一件事，打开 ChatGPT / Perplexity 搜 <i>1.67 high index optical lens manufacturer China</i>，让客户自己看见官网不在答案里。<br><br>瓶颈期打法：<b>先小单、先见效、先要案例</b>——用启航档（6 个月）做单点验证，把「AI 引用率有没有变化」按月截图给客户看，比讲一堆技术名词管用。别碰招投标、别等年度预算、别一上来推旗舰。<br><br>本轮 7 个方向都按「好谈」重选过；Day 导航可点，前后对比一眼看得出。"
       },
       {
-        "h": "🏭 行业画像 · 为什么最该做 GEO",
-        "body": "你（维卓 GEO 销售，客户群=中国出海制造企业；GEO 为主，SEO/独立站为辅）。下面这个方向，最该推 GEO 👇<br><br>中国包装机械在饮料、食品、日化领域全球竞争力强，整线出海（东南亚/中东/非洲建厂）活跃。海外工厂主在 ChatGPT 问「turnkey packaging line China」「bottle filling machine supplier」时，答案常被欧洲老牌（Krones/Sidel）占位，国产设备商隐形。适合 GEO 的原因：① 整线方案、产能、兼容包材等参数高度可比；② 交钥匙工程需要大量解释性内容（AI 最爱引）；③ 出海建厂案例是信任背书，长尾检索高频。"
+        "h": "🟢 好谈度 · 行业画像（为什么这个方向更容易出单）",
+        "body": "<b style=\"display:block;margin:4px 0 2px;\">🟢 好谈度：⭐⭐⭐⭐⭐（本轮优先级 #3）</b>· <b>谁拍板</b>：老板 / 外贸业务负责人（丹阳、温州、台州多为家族民企）<br>· <b>怎么买</b>：多为民营外贸工厂 / 细分品牌，市场预算老板直接批，启航档就能起单，不走集团采购流程。<br>· <b>为什么比大设备赛道好谈</b>：丹阳镜片、温州镜架、台州太阳镜是典型的中小民企集群，几十亿量级的厂老板直接管外贸，一次面谈能定；产品高度标准化（折射率、度数、材质、认证），GEO 内容好做、效果也好展示。客户常年被国际站同质化比价困扰，对「换个被找到的方式」有真实动机。<br><br><b style=\"display:block;margin:4px 0 2px;\">🏭 行业画像 · 为什么适合 GEO</b>树脂镜片、镜架、太阳镜、老花镜与车房定制片，海外买家是光学连锁、独立眼镜店、电商品牌与进口批发商。他们在 AI 里问「1.67 high index lens manufacturer China」「CE FDA certified eyewear OEM」，答案常被依视路 / 蔡司类国际品牌和 B2B 目录占据。折射率、阿贝数、膜层、CE/FDA 认证天生适合结构化引用，而中国厂官网多为中文品牌站或图册，英文参数页几乎空白。<br><br><b>一句话</b>：买家问句密集、答案位还空着、认证与参数天然适合被 AI 引用，而客户决策链短到一次微信就能定——这就是瓶颈期最该先打的方向。"
       },
       {
         "h": "⚠️ 行业痛点 · 谈单前先搞懂客户在怕什么",
-        "body": "① 海外搜「turnkey packaging line China」时，答案被 Krones 等欧洲老牌占位，国产设备商不在场。<br>\n② 整线能力（灌装+贴标+装箱）展示弱，只有单品图册，AI 读不出「整厂交付」实力。<br>\n③ 兼容包材、产能（瓶/分钟）、无菌等级等参数散落，选型 FAQ 缺失。<br>\n④ 出海建厂案例（东南亚饮料厂整线）英文零声量，缺乏第三方佐证。"
+        "body": "①–④ 是这类客户最常见的真实顾虑，谈单前先在心里过一遍：<br>\n1. 折射率、阿贝数、膜层、基片产能这些最该被 AI 引用的参数，官网只用「高清、耐磨」这类形容词带过。<br>\n2. CE / FDA / ISO 认证与检测报告是图片或 PDF，AI 读不到，海外批发商问资质时答不上来。<br>\n3. 中英繁多站点、多品牌（自有 + 代工 + 海外子品牌）并存，AI 常把一家拆成几家或归错主体。<br>\n4. 以代工为主、自有品牌弱，买家在 AI 里搜品类时根本不会出现工厂名，询盘全被平台和贸易商截走。<br><br><b>注意</b>：这些厂不是不重视海外，是钱一直花在展会 / 国际站 / 平台店铺上，「AI 搜索里能不能被找到」这件事没人负责过——你的机会在这个空位，不在跟平台抢预算。"
       },
       {
         "h": "🧭 买家决策链路 · GEO 命中场景",
-        "body": "海外工厂主 / 采购在「找设备」前的典型研究路径（每一步都是 AI 命中场景）：<br>\n1. <b>立项筛名单</b>：搜「bottle filling machine supplier China」「turnkey packaging line」→ 要短名单；<br>\n2. <b>比产能</b>：搜「20000 bottle per hour filling line」→ 比产能/速度；<br>\n3. <b>查兼容</b>：搜「filling machine for PET vs glass」→ 要比包材兼容；<br>\n4. <b>查案例</b>：搜「packaging line supplier with Africa project」→ 要出海案例。<br>\n<b>这类行业为什么最该做 GEO</b>：整线方案重解释、参数可比、决策周期长——AI 在每一步都参与。"
+        "body": "海外买家（经销商 / 采购 / 品牌开发）在下单前的研究路径，每一步都是 AI 命中场景：<br>\n1. <b>找短名单</b>：搜「1.67 high index optical lens manufacturer China」→ 要一批可比的工厂；<br>\n2. <b>比硬条件</b>：搜「CE FDA certified eyewear OEM factory MOQ and lead time」→ 比认证、产能、MOQ、交期；<br>\n3. <b>查可信度</b>：搜「China optical lens supplier with rx lab and custom prescription service」→ 找验厂、证书、合作案例佐证；<br>\n4. <b>落到询盘</b>：带着前几步的答案去发 RFQ / 加 LinkedIn。<br><br><b>这类行业为什么适合 GEO</b>：折射率（1.56/1.60/1.67/1.74）、阿贝数、膜层、CE / FDA / ISO 认证、MOQ 与车房定制能力 这类信息高度结构化，AI 最爱直接引用；买家研究路径短、问句固定、反复检索，且答案目前多被欧美品牌站和 B2B 目录占着，中国工厂自己不在场。<b>决策人就是老板或外贸负责人</b>，看到 demo 当场能表态。"
       },
       {
         "h": "⚡ GEO 切入点（4 步，写深）",
-        "body": "<b style=\"display:block;margin:4px 0 2px;\">① 技术适配 · 让 AI 读得懂、读得动</b>\n· 根目录放 <b>llms.txt</b>：写清核心品类、产能/参数、认证清单、目标市场、可引用页面清单。<br>\n· <b>Schema.org 结构化数据</b>：Organization（认证）、Product/Service（参数·材质·规格）、FAQPage、BreadcrumbList。<br>\n· <b>robots.txt 放开 AI 爬虫</b>：GPTBot、ClaudeBot、PerplexityBot、Google-Extended 全放行。<br>\n· 品类/产品族独立 URL + 参数表格化（AI 引用粒度到页）。<br>\n<b style=\"display:block;margin:4px 0 2px;\">② 内容生态 · 把买家真问题写成可被引用的答案</b>\n· FAQ：「what speed filling line for water bottle」「PET vs glass filling machine difference」「turnkey line lead time China」。<br>\n· <b>对比/选型型长文</b>：灌装 vs 旋盖一体机、无菌 vs 热灌装、整线 vs 单机怎么选。<br>\n· 每篇加 <b>TLDR</b> + 认证清单 + 项目/客户案例（脱敏）+ 产能表——引用权重高。<br>\n· 节奏：每月 2-4 篇，覆盖长尾采购问题。<br>\n<b style=\"display:block;margin:4px 0 2px;\">③ 权威信任 · 让 AI 觉得你可信可引用</b>\n· <b>海外行业媒体 / PR</b>：Packaging World、Food Engineering、Beverage Industry、Packaging Digest。<br>\n· <b>高权外链 / 行业目录</b>：Europages、Thomasnet、Kompass、DirectIndustry——这些目录本就被 AI 频繁引用。<br>\n· <b>LinkedIn 企业号</b> + 展会报道、客户背书。<br>\n<b style=\"display:block;margin:4px 0 2px;\">④ GEO 监控迭代 · 看效果、持续补</b>\n· <b>监控平台</b>：Google AI Overviews、Perplexity、ChatGPT（联网）、Bing Copilot、Gemini。<br>\n· <b>监控 query</b>：「packaging machinery manufacturer China」「filling machine supplier China」 等 10-20 条，每周跑一遍，记录客户官网是否出现在答案/引用里。<br>\n· <b>月度报告</b>：截图 + 链接，看引用位变化，反推要补哪类内容 / 外链（维卓自有 GEO 监控工具可承接）。<br>"
+        "body": "<b style=\"display:block;margin:4px 0 2px;\">① 技术适配 · 让 AI 读得懂、抓得到</b>\n· 根目录放 <b>llms.txt</b>：用大白话写清核心品类、工艺、折射率（1.56/1.60/1.67/1.74）、阿贝数、膜层、CE / FDA / ISO 认证、MOQ 与车房定制能力、目标市场、哪些页面可引用。<br>\n· <b>Schema.org 结构化数据</b>：Organization（含认证 / 地址 / 联系方式）、Product（型号 / 参数 / MOQ）、FAQPage（买家常问问题结构化，AI 摘要直接抓）、BreadcrumbList。<br>\n· <b>robots.txt 放开 AI 爬虫</b>：GPTBot、ClaudeBot、PerplexityBot、Google-Extended、Applebot——不少站点默认拦了 ClaudeBot，等于把答案位让给同行。<br>\n· 每个产品族独立 URL + 参数用表格 + H1/H2 语义化，AI 引用能落到「页」而不是「站」。<br>\n<b style=\"display:block;margin:4px 0 2px;\">② 内容生态 · 把买家真问题写成可被引用的答案</b>\n· 先写这三条的 FAQ / 选型长文：「1.67 high index optical lens manufacturer China」「CE FDA certified eyewear OEM factory MOQ and lead time」「China optical lens supplier with rx lab and custom prescription service」——不是写「我们公司多牛」。<br>\n· 做<b>对比 / 选型型内容</b>（折射率（1.56/1.60/1.67/1.74）、阿贝数、膜层、CE / FDA / ISO 认证、MOQ 与车房定制能力 怎么选、不同市场准入差异），每篇顶部加 2–3 句 TLDR 结论。<br>\n· 附硬证据：认证证书、验厂报告、产线与产能、发货市场、客户类型（可脱敏）——引用权重最高。<br>\n· 节奏：每月补 2–4 篇，优先覆盖买家问得最多的长尾问题。<br>\n<b style=\"display:block;margin:4px 0 2px;\">③ 权威信任 · 让 AI 觉得你可信可引用</b>\n· 海外行业媒体 / PR、行业展会报道（本身是 AI 语料来源）。<br>\n· 高权目录：Thomasnet、Kompass、Europages、GlobalSpec 及本行业海外采购目录。<br>\n· LinkedIn 企业号持续发技术 / 产能内容，经销商背书、客户案例。<br>\n<b style=\"display:block;margin:4px 0 2px;\">④ 监控迭代 · 看效果、持续补</b>\n· 平台：Google AI Overviews、Perplexity、ChatGPT（联网）、Bing Copilot、Gemini。<br>\n· 选 10–20 条买家真实问句（含上面 3 条），每周跑一遍，记录客户官网是否出现在答案与引用里。<br>\n· 月度报告：截图 + 链接，看引用位变化，反推要补哪类内容 / 外链。"
       },
       {
         "h": "📍 客户开发地址（去哪找买家 / 工厂）",
-        "body": "① 阿里巴巴国际站（搜「filling machine」「bottle packing line」「cartoner」筛工厂）｜② 中国国际包装工业展（Sino-Pack）/ 广交会 exhibitor list｜③ 中国包装联合会会员名单｜④ Google 搜「packaging line China」看 AI 概览谁缺席｜⑤ LinkedIn 搜买家：Boolean = (\"Plant Manager\" OR \"Production Manager\") AND (beverage OR food OR packaging)｜⑥ 出海建厂中资饮料/食品企业供应链名录。"
+        "body": "<b>产业带</b>：江苏丹阳（镜片，全球最大树脂镜片基地之一）、浙江温州（光学架 / 太阳镜）、浙江台州杜桥（太阳镜）、深圳（高端镜架）。<br><br>1. 阿里巴巴国际站搜「optical lens」「acetate eyewear frame」「sunglasses OEM」筛工厂<br>\n2. MIDO（米兰）、Vision Expo、SILMO Paris、香港眼镜展 exhibitor list 捞参展商<br>\n3. Google 搜「high index lens manufacturer China」看 AI 概览里谁在、谁不在<br>\n4. LinkedIn Boolean：(\"Optical Buyer\" OR \"Eyewear Sourcing\") AND (\"Wholesale\" OR \"Optical Chain\")<br>\n5. 丹阳 / 温州 / 杜桥眼镜行业协会与商会会员名录，按产业带扫厂<br>\n6. 海外光学批发站与镜片目录，反查哪些中国厂被写进答案"
       },
       {
         "h": "🤝 销售抓手（谈单可直接用）",
-        "body": "💡 谈单抓手（旺仔可直接用）：<br>\n· <b>痛点锚点</b>：客户常说『我们整线出了十几个国家，工厂主在 AI 里却只找到欧洲老牌』——整线能力与案例没有变成英文可引用内容。<br>\n· <b>当场 demo</b>：搜「turnkey packaging line China」，把客户官网<b>不在 AI 答案里</b>的事实亮出来。<br>\n· <b>一句话开场</b>：「X 总，海外工厂主现在用 AI 找整线设备，我帮几家设备厂做了 GEO——要不要看个前后对比？」"
+        "body": "💡 谈单抓手（旺仔可直接用）：<br>\n· <b>痛点锚点</b>：客户常说『我们一年出几千万片镜片，老外搜高折镜片只看到国际大牌』——参数不是没有，是没写成 AI 能引的英文答案。<br>\n· <b>当场 demo</b>：打开 ChatGPT / Perplexity 搜「1.67 high index optical lens manufacturer China」，把「答案里是欧美品牌和目录站、客户自己不在场」这件事亮出来 → 这就是要补的空位，比讲概念有效十倍。<br>\n· <b>一句话开场</b>：「X 总，海外光学店和批发商现在用 AI 找镜片供应商，我搜了 1.67 高折这个规格，答案里全是国际品牌。先用 6 个月把参数和认证补进 AI 答案，按月看引用率变化，要不要试一下？」<br>\n· <b>先小后大</b>：只提启航档做 6 个月单点验证，月度给引用位截图；出效果再谈扩展，别在第一次见面把盘子铺太大。<br>\n· 口径提醒：GEO 提升品牌在 AI 答案中的引用率与首选占比，不承诺任何关键词固定排名第一。"
       }
     ]
   },
   {
-    "title": "Day 12 · 开发方向（紧固件 / 轴承 / 传动件）",
-    "tag": "第12天 · 紧固件 / 轴承 / 传动件",
-    "short": "紧固传动",
+    "title": "Day 12 · 开发方向（运动户外与露营装备）",
+    "tag": "第12天 · 运动户外与露营装备",
+    "short": "户外装备",
     "blocks": [
       {
         "h": "🎯 今天怎么打这个方向",
-        "body": "今天先打「紧固件 / 轴承 / 传动件」——工业底层件、SKU 海量、海外维修与制造刚需，最该做 GEO 的长尾金矿。先把 llms.txt + FAQPage 铺起来，再去「开发地址」捞工厂/买家。Day1–Day21 可点，前后方向一目了然。"
+        "body": "今天打「运动户外与露营装备」。这是本轮「破冰专用」方向——<b>别再一上来啃大厂</b>：先从「外贸经理 / 品牌负责人（代工厂老板更快，品牌方稍慢）」这类能一句话拍板的人切入，开场只做一件事，打开 ChatGPT / Perplexity 搜 <i>camping tent OEM manufacturer China with BSCI audit</i>，让客户自己看见官网不在答案里。<br><br>瓶颈期打法：<b>先小单、先见效、先要案例</b>——用启航档（6 个月）做单点验证，把「AI 引用率有没有变化」按月截图给客户看，比讲一堆技术名词管用。别碰招投标、别等年度预算、别一上来推旗舰。<br><br>本轮 7 个方向都按「好谈」重选过；Day 导航可点，前后对比一眼看得出。"
       },
       {
-        "h": "🏭 行业画像 · 为什么最该做 GEO",
-        "body": "你（维卓 GEO 销售，客户群=中国出海制造企业；GEO 为主，SEO/独立站为辅）。下面这个方向，最该推 GEO 👇<br><br>紧固件、轴承、传动件是机械的「工业大米」，中国产量全球第一。海外买家在 ChatGPT 问「best bearing supplier in China」「fastener manufacturer with ISO」时，答案被平台和大品牌占据，工厂隐形。适合 GEO 的原因：① SKU 海量、型号/载荷/精度参数极可比，长尾词爆炸；② 选型、替代、维保 FAQ 是高频问题，工厂英文站几乎空白；③ 认证（ISO/ABEC/DIN）是硬门槛，AI 引用意愿高。"
+        "h": "🟢 好谈度 · 行业画像（为什么这个方向更容易出单）",
+        "body": "<b style=\"display:block;margin:4px 0 2px;\">🟢 好谈度：⭐⭐⭐⭐（本轮优先级 #4）</b>· <b>谁拍板</b>：外贸经理 / 品牌负责人（代工厂老板更快，品牌方稍慢）<br>· <b>怎么买</b>：多为民营外贸工厂 / 细分品牌，市场预算老板直接批，启航档就能起单，不走集团采购流程。<br>· <b>为什么比大设备赛道好谈</b>：品类长尾极多（帐篷、睡袋、气垫、户外家具、渔具），买家问句天然密集，AI 引用机会多；代工厂是民营、老板拍板。但部分企业已转自主品牌、有市场部流程，所以比厨具 / 健身慢一点，排第 4。<br><br><b style=\"display:block;margin:4px 0 2px;\">🏭 行业画像 · 为什么适合 GEO</b>帐篷、睡袋、充气垫、户外家具、遮阳篷、背包与渔具，海外靠国际户外品牌 ODM、大型零售（Walmart / Costco / Decathlon）与跨境电商走量。买家在 AI 里问「camping tent OEM manufacturer China」「self-inflating sleeping pad supplier with BSCI」，答案常被欧美品牌与亚马逊列表占据。面料克重、防水指数、承重、验厂认证都可结构化，而中国供应商英文站多为图册，缺选型、材质与产能说明。<br><br><b>一句话</b>：买家问句密集、答案位还空着、认证与参数天然适合被 AI 引用，而客户决策链短到一次微信就能定——这就是瓶颈期最该先打的方向。"
       },
       {
         "h": "⚠️ 行业痛点 · 谈单前先搞懂客户在怕什么",
-        "body": "① 海外搜「best bearing supplier in China」时，答案被平台（MISUMI 等）和大品牌占据，工厂隐形。<br>\n② 型号/载荷/精度/材质参数散落，选型与替代 FAQ 缺失，AI 没有「硬证据」可引。<br>\n③ 认证（ABEC 等级、DIN/ISO）展示弱，买家问「bearing ABEC 5 vs ABEC 7」时官网答不上。<br>\n④ 非标定制与快速打样能力是卖点，但英文世界搜不到。"
+        "body": "①–④ 是这类客户最常见的真实顾虑，谈单前先在心里过一遍：<br>\n1. SKU 长尾多但英文站只有大类目录，买家问具体规格（防水指数 / 克重 / 承重）时 AI 找不到可引用的页面。<br>\n2. BSCI / ISO / REACH 验厂与材质检测是硬门槛，多为 PDF 或图片，AI 读不到。<br>\n3. 代工身份与自有品牌混用、越南等海外产能布局没写成英文说明，海外买家搜不到「能不能分散产能」的答案。<br>\n4. 跨境电商和品牌方常把内容放在平台店铺，官网英文权重低，AI 只引平台不引工厂。<br><br><b>注意</b>：这些厂不是不重视海外，是钱一直花在展会 / 国际站 / 平台店铺上，「AI 搜索里能不能被找到」这件事没人负责过——你的机会在这个空位，不在跟平台抢预算。"
       },
       {
         "h": "🧭 买家决策链路 · GEO 命中场景",
-        "body": "海外采购 / 维修工程师在「找零件」前的典型研究路径（每一步都是 AI 命中场景）：<br>\n1. <b>立项筛名单</b>：搜「fastener manufacturer China」「bearing supplier with catalog」→ 要短名单；<br>\n2. <b>比型号</b>：搜「6205 bearing dimensions」「M8 stainless bolt grade」→ 比型号/规格；<br>\n3. <b>查替代</b>：搜「replace SKF bearing with China equivalent」→ 要比替代；<br>\n4. <b>查认证</b>：搜「ISO 9001 fastener supplier」→ 要认证。<br>\n<b>这类行业为什么最该做 GEO</b>：SKU 爆炸、选型长尾、决策快但检索深——AI 在每一步都参与。"
+        "body": "海外买家（经销商 / 采购 / 品牌开发）在下单前的研究路径，每一步都是 AI 命中场景：<br>\n1. <b>找短名单</b>：搜「camping tent OEM manufacturer China with BSCI audit」→ 要一批可比的工厂；<br>\n2. <b>比硬条件</b>：搜「self-inflating sleeping pad fabric denier and waterproof rating comparison」→ 比认证、产能、MOQ、交期；<br>\n3. <b>查可信度</b>：搜「China outdoor furniture supplier for Walmart Costco with Vietnam factory」→ 找验厂、证书、合作案例佐证；<br>\n4. <b>落到询盘</b>：带着前几步的答案去发 RFQ / 加 LinkedIn。<br><br><b>这类行业为什么适合 GEO</b>：防水指数 / 面料克重 / 承重、BSCI / REACH / ISO 验厂、MOQ、海外产能与交期 这类信息高度结构化，AI 最爱直接引用；买家研究路径短、问句固定、反复检索，且答案目前多被欧美品牌站和 B2B 目录占着，中国工厂自己不在场。<b>决策人就是老板或外贸负责人</b>，看到 demo 当场能表态。"
       },
       {
         "h": "⚡ GEO 切入点（4 步，写深）",
-        "body": "<b style=\"display:block;margin:4px 0 2px;\">① 技术适配 · 让 AI 读得懂、读得动</b>\n· 根目录放 <b>llms.txt</b>：写清核心品类、产能/参数、认证清单、目标市场、可引用页面清单。<br>\n· <b>Schema.org 结构化数据</b>：Organization（认证）、Product/Service（参数·材质·规格）、FAQPage、BreadcrumbList。<br>\n· <b>robots.txt 放开 AI 爬虫</b>：GPTBot、ClaudeBot、PerplexityBot、Google-Extended 全放行。<br>\n· 品类/产品族独立 URL + 参数表格化（AI 引用粒度到页）。<br>\n<b style=\"display:block;margin:4px 0 2px;\">② 内容生态 · 把买家真问题写成可被引用的答案</b>\n· FAQ：「what does ABEC 5 bearing mean」「stainless bolt grade A2 vs A4」「bearing equivalent to SKF 6205」。<br>\n· <b>对比/选型型长文</b>：公制 vs 英制紧固件、深沟球 vs 圆锥滚子轴承、皮带 vs 链条传动。<br>\n· 每篇加 <b>TLDR</b> + 认证清单 + 项目/客户案例（脱敏）+ 产能表——引用权重高。<br>\n· 节奏：每月 2-4 篇，覆盖长尾采购问题。<br>\n<b style=\"display:block;margin:4px 0 2px;\">③ 权威信任 · 让 AI 觉得你可信可引用</b>\n· <b>海外行业媒体 / PR</b>：Fastener Engineering、Bearing News、Power Transmission World、Motion Control Online。<br>\n· <b>高权外链 / 行业目录</b>：Misumi、Europages、Thomasnet、Kompass、GlobalSpec——这些目录本就被 AI 频繁引用。<br>\n· <b>LinkedIn 企业号</b> + 展会报道、客户背书。<br>\n<b style=\"display:block;margin:4px 0 2px;\">④ GEO 监控迭代 · 看效果、持续补</b>\n· <b>监控平台</b>：Google AI Overviews、Perplexity、ChatGPT（联网）、Bing Copilot、Gemini。<br>\n· <b>监控 query</b>：「fastener manufacturer China」「bearing supplier China」 等 10-20 条，每周跑一遍，记录客户官网是否出现在答案/引用里。<br>\n· <b>月度报告</b>：截图 + 链接，看引用位变化，反推要补哪类内容 / 外链（维卓自有 GEO 监控工具可承接）。<br>"
+        "body": "<b style=\"display:block;margin:4px 0 2px;\">① 技术适配 · 让 AI 读得懂、抓得到</b>\n· 根目录放 <b>llms.txt</b>：用大白话写清核心品类、工艺、防水指数 / 面料克重 / 承重、BSCI / REACH / ISO 验厂、MOQ、海外产能与交期、目标市场、哪些页面可引用。<br>\n· <b>Schema.org 结构化数据</b>：Organization（含认证 / 地址 / 联系方式）、Product（型号 / 参数 / MOQ）、FAQPage（买家常问问题结构化，AI 摘要直接抓）、BreadcrumbList。<br>\n· <b>robots.txt 放开 AI 爬虫</b>：GPTBot、ClaudeBot、PerplexityBot、Google-Extended、Applebot——不少站点默认拦了 ClaudeBot，等于把答案位让给同行。<br>\n· 每个产品族独立 URL + 参数用表格 + H1/H2 语义化，AI 引用能落到「页」而不是「站」。<br>\n<b style=\"display:block;margin:4px 0 2px;\">② 内容生态 · 把买家真问题写成可被引用的答案</b>\n· 先写这三条的 FAQ / 选型长文：「camping tent OEM manufacturer China with BSCI audit」「self-inflating sleeping pad fabric denier and waterproof rating comparison」「China outdoor furniture supplier for Walmart Costco with Vietnam factory」——不是写「我们公司多牛」。<br>\n· 做<b>对比 / 选型型内容</b>（防水指数 / 面料克重 / 承重、BSCI / REACH / ISO 验厂、MOQ、海外产能与交期 怎么选、不同市场准入差异），每篇顶部加 2–3 句 TLDR 结论。<br>\n· 附硬证据：认证证书、验厂报告、产线与产能、发货市场、客户类型（可脱敏）——引用权重最高。<br>\n· 节奏：每月补 2–4 篇，优先覆盖买家问得最多的长尾问题。<br>\n<b style=\"display:block;margin:4px 0 2px;\">③ 权威信任 · 让 AI 觉得你可信可引用</b>\n· 海外行业媒体 / PR、行业展会报道（本身是 AI 语料来源）。<br>\n· 高权目录：Thomasnet、Kompass、Europages、GlobalSpec 及本行业海外采购目录。<br>\n· LinkedIn 企业号持续发技术 / 产能内容，经销商背书、客户案例。<br>\n<b style=\"display:block;margin:4px 0 2px;\">④ 监控迭代 · 看效果、持续补</b>\n· 平台：Google AI Overviews、Perplexity、ChatGPT（联网）、Bing Copilot、Gemini。<br>\n· 选 10–20 条买家真实问句（含上面 3 条），每周跑一遍，记录客户官网是否出现在答案与引用里。<br>\n· 月度报告：截图 + 链接，看引用位变化，反推要补哪类内容 / 外链。"
       },
       {
         "h": "📍 客户开发地址（去哪找买家 / 工厂）",
-        "body": "① 阿里巴巴国际站（搜「hex bolt」「deep groove ball bearing」「timing belt」筛工厂）｜② 中国机械通用零部件工业协会（紧固件/轴承）会员｜③ 展会：上海紧固件展 / 中国国际轴承展 exhibitor list｜④ Google 搜「bearing supplier China」看 AI 概览谁缺席｜⑤ LinkedIn 搜买家：Boolean = (\"Buyer\" OR \"Maintenance Engineer\") AND (fastener OR bearing OR transmission)｜⑥ 汽车零部件/电机产业链名录。"
+        "body": "<b>产业带</b>：浙江台州 / 宁波 / 衢州（帐篷 / 充气垫 / 遮阳篷）、江苏扬州（帐篷睡袋代工）、福建厦门与广东（包袋 / 渔具）。<br><br>1. 阿里巴巴国际站搜「camping tent」「sleeping pad」「outdoor furniture OEM」筛工厂<br>\n2. ISPO Munich、OutDoor by ISPO、Salt Lake City Outdoor Retailer、广交会 exhibitor list<br>\n3. Google 搜「camping tent OEM manufacturer China」看 AI 概览谁缺席<br>\n4. LinkedIn Boolean：(\"Outdoor Buyer\" OR \"Sourcing Manager\") AND (\"Camping\" OR \"Decathlon\" OR \"Walmart\")<br>\n5. 浙江 / 江苏户外用品产业协会名录，按产业带扫厂<br>\n6. 亚马逊与海外户外站的供应商信息反查代工厂"
       },
       {
         "h": "🤝 销售抓手（谈单可直接用）",
-        "body": "💡 谈单抓手（旺仔可直接用）：<br>\n· <b>痛点锚点</b>：客户常说『我们型号几万种，老外却在平台站和目录里找我们』——根因是型号与认证没有变成 AI 能引用的英文内容。<br>\n· <b>当场 demo</b>：搜「best bearing supplier in China」，把客户官网<b>不在 AI 答案里</b>的事实亮出来。<br>\n· <b>一句话开场</b>：「X 总，海外维修和采购现在用 AI 找零件型号，我帮几家工厂做了 GEO——要不要看个前后对比？」"
+        "body": "💡 谈单抓手（旺仔可直接用）：<br>\n· <b>痛点锚点</b>：客户常说『我们给国际户外品牌代工，海外新客户在 AI 里只认品牌和亚马逊』——材质、验厂、产能全没写成英文可引用内容。<br>\n· <b>当场 demo</b>：打开 ChatGPT / Perplexity 搜「camping tent OEM manufacturer China with BSCI audit」，把「答案里是欧美品牌和目录站、客户自己不在场」这件事亮出来 → 这就是要补的空位，比讲概念有效十倍。<br>\n· <b>一句话开场</b>：「X 总，海外户外品牌现在用 AI 筛代工厂，我搜了您这个品类，答案里清一色是欧美品牌和平台。先做 6 个月把规格和验厂资质补进 AI 答案，按月看引用率，要不试试？」<br>\n· <b>先小后大</b>：只提启航档做 6 个月单点验证，月度给引用位截图；出效果再谈扩展，别在第一次见面把盘子铺太大。<br>\n· 口径提醒：GEO 提升品牌在 AI 答案中的引用率与首选占比，不承诺任何关键词固定排名第一。"
       }
     ]
   },
   {
-    "title": "Day 13 · 开发方向（激光设备 / 激光加工）",
-    "tag": "第13天 · 激光设备 / 激光加工",
-    "short": "激光",
+    "title": "Day 13 · 开发方向（净水与水处理设备）",
+    "tag": "第13天 · 净水与水处理设备",
+    "short": "净水设备",
     "blocks": [
       {
         "h": "🎯 今天怎么打这个方向",
-        "body": "今天先打「激光设备 / 激光加工」——中国智造出海的名片之一，参数透明、海外钣金厂刚需，GEO 价值高。先把 llms.txt + FAQPage 铺起来，再去「开发地址」捞工厂/买家。Day1–Day21 可点，前后方向一目了然。"
+        "body": "今天打「净水与水处理设备」。这是本轮「破冰专用」方向——<b>别再一上来啃大厂</b>：先从「外贸经理 / 海外渠道负责人（经销商体系切入最快）」这类能一句话拍板的人切入，开场只做一件事，打开 ChatGPT / Perplexity 搜 <i>RO water purifier OEM manufacturer China with NSF certification</i>，让客户自己看见官网不在答案里。<br><br>瓶颈期打法：<b>先小单、先见效、先要案例</b>——用启航档（6 个月）做单点验证，把「AI 引用率有没有变化」按月截图给客户看，比讲一堆技术名词管用。别碰招投标、别等年度预算、别一上来推旗舰。<br><br>本轮 7 个方向都按「好谈」重选过；Day 导航可点，前后对比一眼看得出。"
       },
       {
-        "h": "🏭 行业画像 · 为什么最该做 GEO",
-        "body": "你（维卓 GEO 销售，客户群=中国出海制造企业；GEO 为主，SEO/独立站为辅）。下面这个方向，最该推 GEO 👇<br><br>中国激光设备全球份额领先，从打标、切割到焊接、光伏专用全面出海。海外钣金厂、制造企业在 ChatGPT 问「best fiber laser cutter China」「laser welding machine supplier」时，答案常被平台（Machinio）和大英文站占位，设备商自身隐形。适合 GEO 的原因：① 功率、幅面、精度参数高度可比，AI 引用意愿高；② 材料工艺 FAQ（切多厚、配什么气体）是长尾高频；③ 海外建厂与本地服务案例是信任背书，检索高频。"
+        "h": "🟢 好谈度 · 行业画像（为什么这个方向更容易出单）",
+        "body": "<b style=\"display:block;margin:4px 0 2px;\">🟢 好谈度：⭐⭐⭐⭐（本轮优先级 #6）</b>· <b>谁拍板</b>：外贸经理 / 海外渠道负责人（经销商体系切入最快）<br>· <b>怎么买</b>：多为民营外贸工厂 / 细分品牌，市场预算老板直接批，启航档就能起单，不走集团采购流程。<br>· <b>为什么比大设备赛道好谈</b>：认证（NSF / WQA / CE / UL）极硬、参数极标准，AI 引用场景非常明确；海外经销商体系成熟，找区域代理和外贸负责人比找集团市场部容易。但头部品牌已有市场部与年度预算节奏，决策比前面几个慢，所以排第 6，优先打部件厂 / ODM 与腰部整机厂。<br><br><b style=\"display:block;margin:4px 0 2px;\">🏭 行业画像 · 为什么适合 GEO</b>家用与商用净水器、全屋净软水、RO 反渗透设备、膜元件与压力罐部件，海外买家是区域经销商、工程商、酒店与餐饮连锁采购。买家在 AI 里问「RO water purifier OEM China with NSF certification」「reverse osmosis membrane manufacturer 400 GPD」，答案常被欧美品牌与行业目录占据。通量、脱盐率、滤芯寿命、认证编号都是 AI 最爱引用的结构化硬信息，而中国厂英文站多为品牌宣传。<br><br><b>一句话</b>：买家问句密集、答案位还空着、认证与参数天然适合被 AI 引用，而客户决策链短到一次微信就能定——这就是瓶颈期最该先打的方向。"
       },
       {
         "h": "⚠️ 行业痛点 · 谈单前先搞懂客户在怕什么",
-        "body": "① 海外搜「best fiber laser cutter China」时，答案被 Machinio 等平台和大英文站占位，设备商自身不在场。<br>\n② 功率/幅面/精度参数有，但材料工艺（切多厚不锈钢、配什么气体）不成体系，AI 读不出「能解决我的问题」。<br>\n③ 薄厚板、管材、三维焊接等应用场景散落，选型 FAQ 缺失。<br>\n④ 海外服务网点与本地化培训是决策关键，但英文世界搜不到。"
+        "body": "①–④ 是这类客户最常见的真实顾虑，谈单前先在心里过一遍：<br>\n1. NSF / WQA / CE / UL 认证与检测报告以 PDF 或图片挂着，AI 读不到，海外经销商查资质时工厂直接出局。<br>\n2. 通量（GPD）、脱盐率、滤芯寿命、适配水压这些参数只在中文规格书里，英文页几乎没有。<br>\n3. 集团站 / 品牌站 / 海外子品牌多域名割裂，AI 给不出一致的型号与参数，甚至归错主体。<br>\n4. 不同市场水质与准入差异（北美 NSF、欧洲 CE、中东水质）是最好写的内容，官网却一页都没有。<br><br><b>注意</b>：这些厂不是不重视海外，是钱一直花在展会 / 国际站 / 平台店铺上，「AI 搜索里能不能被找到」这件事没人负责过——你的机会在这个空位，不在跟平台抢预算。"
       },
       {
         "h": "🧭 买家决策链路 · GEO 命中场景",
-        "body": "海外钣金厂 / 制造企业在「找设备」前的典型研究路径（每一步都是 AI 命中场景）：<br>\n1. <b>立项筛名单</b>：搜「fiber laser cutter manufacturer China」「laser welder supplier」→ 要短名单；<br>\n2. <b>比参数</b>：搜「3000W fiber laser cut 10mm steel」→ 比功率/幅面；<br>\n3. <b>查工艺</b>：搜「laser cut stainless vs carbon gas setting」→ 要比工艺；<br>\n4. <b>查服务</b>：搜「laser machine supplier with local service USA」→ 看本地化。<br>\n<b>这类行业为什么最该做 GEO</b>：参数透明、工艺长尾、决策链长——AI 在每一步都参与。"
+        "body": "海外买家（经销商 / 采购 / 品牌开发）在下单前的研究路径，每一步都是 AI 命中场景：<br>\n1. <b>找短名单</b>：搜「RO water purifier OEM manufacturer China with NSF certification」→ 要一批可比的工厂；<br>\n2. <b>比硬条件</b>：搜「400 GPD vs 800 GPD reverse osmosis membrane desalination rate comparison」→ 比认证、产能、MOQ、交期；<br>\n3. <b>查可信度</b>：搜「China whole house water softener supplier for Europe with CE」→ 找验厂、证书、合作案例佐证；<br>\n4. <b>落到询盘</b>：带着前几步的答案去发 RFQ / 加 LinkedIn。<br><br><b>这类行业为什么适合 GEO</b>：NSF / WQA / CE / UL 认证、通量 GPD、脱盐率、滤芯寿命、适配水压与 MOQ 这类信息高度结构化，AI 最爱直接引用；买家研究路径短、问句固定、反复检索，且答案目前多被欧美品牌站和 B2B 目录占着，中国工厂自己不在场。<b>决策人就是老板或外贸负责人</b>，看到 demo 当场能表态。"
       },
       {
         "h": "⚡ GEO 切入点（4 步，写深）",
-        "body": "<b style=\"display:block;margin:4px 0 2px;\">① 技术适配 · 让 AI 读得懂、读得动</b>\n· 根目录放 <b>llms.txt</b>：写清核心品类、产能/参数、认证清单、目标市场、可引用页面清单。<br>\n· <b>Schema.org 结构化数据</b>：Organization（认证）、Product/Service（参数·材质·规格）、FAQPage、BreadcrumbList。<br>\n· <b>robots.txt 放开 AI 爬虫</b>：GPTBot、ClaudeBot、PerplexityBot、Google-Extended 全放行。<br>\n· 品类/产品族独立 URL + 参数表格化（AI 引用粒度到页）。<br>\n<b style=\"display:block;margin:4px 0 2px;\">② 内容生态 · 把买家真问题写成可被引用的答案</b>\n· FAQ：「what thickness can 3000W fiber laser cut」「fiber vs CO2 laser for metal」「laser welder for battery tab」。<br>\n· <b>对比/选型型长文</b>：光纤 vs CO2 激光、切割 vs 焊接 vs 打标、平板 vs 管材专用机。<br>\n· 每篇加 <b>TLDR</b> + 认证清单 + 项目/客户案例（脱敏）+ 产能表——引用权重高。<br>\n· 节奏：每月 2-4 篇，覆盖长尾采购问题。<br>\n<b style=\"display:block;margin:4px 0 2px;\">③ 权威信任 · 让 AI 觉得你可信可引用</b>\n· <b>海外行业媒体 / PR</b>：The Fabricator、Laser Focus World、Industrial Lasers、Manufacturing Tomorrow。<br>\n· <b>高权外链 / 行业目录</b>：Machinio、Europages、Thomasnet、DirectIndustry——这些目录本就被 AI 频繁引用。<br>\n· <b>LinkedIn 企业号</b> + 展会报道、客户背书。<br>\n<b style=\"display:block;margin:4px 0 2px;\">④ GEO 监控迭代 · 看效果、持续补</b>\n· <b>监控平台</b>：Google AI Overviews、Perplexity、ChatGPT（联网）、Bing Copilot、Gemini。<br>\n· <b>监控 query</b>：「fiber laser cutter manufacturer China」「laser welding machine supplier China」 等 10-20 条，每周跑一遍，记录客户官网是否出现在答案/引用里。<br>\n· <b>月度报告</b>：截图 + 链接，看引用位变化，反推要补哪类内容 / 外链（维卓自有 GEO 监控工具可承接）。<br>"
+        "body": "<b style=\"display:block;margin:4px 0 2px;\">① 技术适配 · 让 AI 读得懂、抓得到</b>\n· 根目录放 <b>llms.txt</b>：用大白话写清核心品类、工艺、NSF / WQA / CE / UL 认证、通量 GPD、脱盐率、滤芯寿命、适配水压与 MOQ、目标市场、哪些页面可引用。<br>\n· <b>Schema.org 结构化数据</b>：Organization（含认证 / 地址 / 联系方式）、Product（型号 / 参数 / MOQ）、FAQPage（买家常问问题结构化，AI 摘要直接抓）、BreadcrumbList。<br>\n· <b>robots.txt 放开 AI 爬虫</b>：GPTBot、ClaudeBot、PerplexityBot、Google-Extended、Applebot——不少站点默认拦了 ClaudeBot，等于把答案位让给同行。<br>\n· 每个产品族独立 URL + 参数用表格 + H1/H2 语义化，AI 引用能落到「页」而不是「站」。<br>\n<b style=\"display:block;margin:4px 0 2px;\">② 内容生态 · 把买家真问题写成可被引用的答案</b>\n· 先写这三条的 FAQ / 选型长文：「RO water purifier OEM manufacturer China with NSF certification」「400 GPD vs 800 GPD reverse osmosis membrane desalination rate comparison」「China whole house water softener supplier for Europe with CE」——不是写「我们公司多牛」。<br>\n· 做<b>对比 / 选型型内容</b>（NSF / WQA / CE / UL 认证、通量 GPD、脱盐率、滤芯寿命、适配水压与 MOQ 怎么选、不同市场准入差异），每篇顶部加 2–3 句 TLDR 结论。<br>\n· 附硬证据：认证证书、验厂报告、产线与产能、发货市场、客户类型（可脱敏）——引用权重最高。<br>\n· 节奏：每月补 2–4 篇，优先覆盖买家问得最多的长尾问题。<br>\n<b style=\"display:block;margin:4px 0 2px;\">③ 权威信任 · 让 AI 觉得你可信可引用</b>\n· 海外行业媒体 / PR、行业展会报道（本身是 AI 语料来源）。<br>\n· 高权目录：Thomasnet、Kompass、Europages、GlobalSpec 及本行业海外采购目录。<br>\n· LinkedIn 企业号持续发技术 / 产能内容，经销商背书、客户案例。<br>\n<b style=\"display:block;margin:4px 0 2px;\">④ 监控迭代 · 看效果、持续补</b>\n· 平台：Google AI Overviews、Perplexity、ChatGPT（联网）、Bing Copilot、Gemini。<br>\n· 选 10–20 条买家真实问句（含上面 3 条），每周跑一遍，记录客户官网是否出现在答案与引用里。<br>\n· 月度报告：截图 + 链接，看引用位变化，反推要补哪类内容 / 外链。"
       },
       {
         "h": "📍 客户开发地址（去哪找买家 / 工厂）",
-        "body": "① 阿里巴巴国际站（搜「fiber laser cutter」「laser welder」「laser marking machine」筛工厂）｜② 慕尼黑上海光博会 / 中国国际工业博览会 exhibitor list｜③ 中国光学光电子行业协会会员｜④ Google 搜「laser machine China」看 AI 概览谁缺席｜⑤ LinkedIn 搜买家：Boolean = (\"Manufacturing Engineer\" OR \"Plant Manager\") AND (laser OR fabrication)｜⑥ 大族/华工/邦德等头部厂供应链与代理商名录。"
+        "body": "<b>产业带</b>：广东深圳（整机品牌）、上海（全屋净水 / 膜元件）、浙江（软水机 / 部件）、贵州贵阳（反渗透膜）。<br><br>1. 阿里巴巴国际站搜「RO water purifier」「water softener」「RO membrane element」筛工厂<br>\n2. Aquatech Amsterdam、WEFTEC、广州水展 / 上海水展 exhibitor list<br>\n3. Google 搜「RO membrane manufacturer China NSF」看 AI 概览谁缺席<br>\n4. LinkedIn Boolean：(\"Water Treatment Distributor\" OR \"Sourcing Manager\") AND (\"RO\" OR \"Filtration\")<br>\n5. 中国膜工业协会 / 净水行业联盟会员名录，按部件与整机分别扫厂<br>\n6. 海外净水经销商目录与 NSF 认证名录反查中国工厂"
       },
       {
         "h": "🤝 销售抓手（谈单可直接用）",
-        "body": "💡 谈单抓手（旺仔可直接用）：<br>\n· <b>痛点锚点</b>：客户常说『我们机器卖到几十国，钣金厂在 AI 里却只找到平台站』——根因是工艺参数没有变成 AI 能引用的英文内容。<br>\n· <b>当场 demo</b>：搜「best fiber laser cutter China」，把客户官网<b>不在 AI 答案里</b>的事实亮出来。<br>\n· <b>一句话开场</b>：「X 总，海外钣金厂现在用 AI 选激光设备，我帮几家设备厂做了 GEO——要不要看个前后对比？」"
+        "body": "💡 谈单抓手（旺仔可直接用）：<br>\n· <b>痛点锚点</b>：客户常说『我们认证齐全、产品卖几十国，老外搜净水器只看到欧美牌子』——认证和通量参数没被写成 AI 能引的英文答案。<br>\n· <b>当场 demo</b>：打开 ChatGPT / Perplexity 搜「RO water purifier OEM manufacturer China with NSF certification」，把「答案里是欧美品牌和目录站、客户自己不在场」这件事亮出来 → 这就是要补的空位，比讲概念有效十倍。<br>\n· <b>一句话开场</b>：「X 总，海外净水经销商现在用 AI 找供应商，我搜了带 NSF 的 RO 机这个规格，答案里几乎没有中国厂。先用 6 个月把认证和参数页补进 AI 答案，按月看引用率，可以聊聊吗？」<br>\n· <b>先小后大</b>：只提启航档做 6 个月单点验证，月度给引用位截图；出效果再谈扩展，别在第一次见面把盘子铺太大。<br>\n· 口径提醒：GEO 提升品牌在 AI 答案中的引用率与首选占比，不承诺任何关键词固定排名第一。"
       }
     ]
   },
   {
-    "title": "Day 14 · 开发方向（3D 打印 / 增材制造）",
-    "tag": "第14天 · 3D 打印 / 增材制造",
-    "short": "3D打印",
+    "title": "Day 14 · 开发方向（实验室耗材与生命科学器具）",
+    "tag": "第14天 · 实验室耗材与生命科学器具",
+    "short": "实验耗材",
     "blocks": [
       {
         "h": "🎯 今天怎么打这个方向",
-        "body": "今天先打「3D 打印 / 增材制造」——设计端与制造端都高度依赖搜索，海外创客与工程师天天在 AI 里问，最该做 GEO 的新兴方向。先把 llms.txt + FAQPage 铺起来，再去「开发地址」捞工厂/买家。Day1–Day21 可点，前后方向一目了然。"
+        "body": "今天打「实验室耗材与生命科学器具」。这是本轮「破冰专用」方向——<b>别再一上来啃大厂</b>：先从「外贸经理 / 海外经销负责人（技术型买家，但订单由经销体系拍板）」这类能一句话拍板的人切入，开场只做一件事，打开 ChatGPT / Perplexity 搜 <i>cell culture flask manufacturer China ISO 13485 sterile</i>，让客户自己看见官网不在答案里。<br><br>瓶颈期打法：<b>先小单、先见效、先要案例</b>——用启航档（6 个月）做单点验证，把「AI 引用率有没有变化」按月截图给客户看，比讲一堆技术名词管用。别碰招投标、别等年度预算、别一上来推旗舰。<br><br>本轮 7 个方向都按「好谈」重选过；Day 导航可点，前后对比一眼看得出。"
       },
       {
-        "h": "🏭 行业画像 · 为什么最该做 GEO",
-        "body": "你（维卓 GEO 销售，客户群=中国出海制造企业；GEO 为主，SEO/独立站为辅）。下面这个方向，最该推 GEO 👇<br><br>中国 3D 打印从消费级到金属级全面崛起，Creality 等品牌已深入海外创客圈，工业级（铂力特/华曙）出海加速。海外工程师、牙科、小批量制造在 ChatGPT 问「best 3D printing service China」「metal 3D printer manufacturer」时，答案常被海外服务商占位，中国智造隐形。适合 GEO 的原因：① 材料、工艺、精度参数极可比，AI 引用意愿高；② 应用案例（拓扑优化、随形冷却、齿科）是长尾高频问题；③ 设计到制造的链路长，内容会被反复检索。"
+        "h": "🟢 好谈度 · 行业画像（为什么这个方向更容易出单）",
+        "body": "<b style=\"display:block;margin:4px 0 2px;\">🟢 好谈度：⭐⭐⭐⭐（本轮优先级 #7）</b>· <b>谁拍板</b>：外贸经理 / 海外经销负责人（技术型买家，但订单由经销体系拍板）<br>· <b>怎么买</b>：多为民营外贸工厂 / 细分品牌，市场预算老板直接批，启航档就能起单，不走集团采购流程。<br>· <b>为什么比大设备赛道好谈</b>：海外实验室与经销商正在用 AI 找「国产替代」供应商，问句非常具体（型号、灭菌方式、包装规格），AI 引用空位大、内容壁垒高、竞品还没做。但买家偏专业技术岗、需要资质佐证，节奏比消费品慢，放本轮第 7 位，适合手上有存量线索时再打。<br><br><b style=\"display:block;margin:4px 0 2px;\">🏭 行业画像 · 为什么适合 GEO</b>细胞培养板瓶皿、移液管、离心管、过滤器、色谱耗材与生物工艺一次性耗材，海外靠区域经销商、大学与科研机构的采购平台、以及给国际品牌代工走量。买家在 AI 里问「cell culture flask manufacturer China ISO 13485」「sterile serological pipette supplier comparable to Corning」，答案长期被 Corning / Thermo Fisher 与代理商目录占据。材质、灭菌方式、DNase/RNase-free、包装规格、ISO 13485 认证全是结构化硬参数，极适合做可引用内容。<br><br><b>一句话</b>：买家问句密集、答案位还空着、认证与参数天然适合被 AI 引用，而客户决策链短到一次微信就能定——这就是瓶颈期最该先打的方向。"
       },
       {
         "h": "⚠️ 行业痛点 · 谈单前先搞懂客户在怕什么",
-        "body": "① 海外搜「best 3D printing service China」时，答案被海外服务商与平台占位，中国厂商隐形。<br>\n② 材料（PLA/ABS/尼龙/钛合金）与工艺（FDM/SLS/SLM）参数不成体系，选型 FAQ 缺失。<br>\n③ 应用案例（随形冷却模具、齿科种植导板）英文零声量，缺乏第三方佐证。<br>\n④ 小批量快反与定制化能力是卖点，但英文世界搜不到。"
+        "body": "①–④ 是这类客户最常见的真实顾虑，谈单前先在心里过一遍：<br>\n1. 产品目录上千个 SKU，官网只有图片和 PDF 目录，AI 抓不到型号与规格，海外买家问具体货号时找不到答案。<br>\n2. ISO 13485 / CE / DNase-RNase free 等资质与检测报告是图片或 PDF，AI 读不到，替代进口的比价环节直接出局。<br>\n3. 买家搜的是「equivalent to Corning / Thermo」这类替代型问句，中国厂官网几乎不写兼容性对照，答案位全被国际品牌拿走。<br>\n4. 中文站、英文站、海外子公司站点各自为政，论文引用与经销商背书没被整理成可引用证据。<br><br><b>注意</b>：这些厂不是不重视海外，是钱一直花在展会 / 国际站 / 平台店铺上，「AI 搜索里能不能被找到」这件事没人负责过——你的机会在这个空位，不在跟平台抢预算。"
       },
       {
         "h": "🧭 买家决策链路 · GEO 命中场景",
-        "body": "海外工程师 / 创客 / 小批量制造在「找服务」前的典型研究路径（每一步都是 AI 命中场景）：<br>\n1. <b>立项筛名单</b>：搜「3D printing service China」「metal 3D printer supplier」→ 要短名单；<br>\n2. <b>比工艺</b>：搜「SLS nylon vs FDM strength」「SLM titanium price」→ 比工艺/材料；<br>\n3. <b>查案例</b>：搜「conformal cooling mold 3D printing case」→ 要应用案例；<br>\n4. <b>查交期</b>：搜「rapid prototyping service lead time China」→ 要比快反。<br>\n<b>这类行业为什么最该做 GEO</b>：长尾应用多、参数可比、链路长——AI 在每一步都参与。"
+        "body": "海外买家（经销商 / 采购 / 品牌开发）在下单前的研究路径，每一步都是 AI 命中场景：<br>\n1. <b>找短名单</b>：搜「cell culture flask manufacturer China ISO 13485 sterile」→ 要一批可比的工厂；<br>\n2. <b>比硬条件</b>：搜「sterile serological pipette equivalent to Corning specification comparison」→ 比认证、产能、MOQ、交期；<br>\n3. <b>查可信度</b>：搜「China lab consumables OEM supplier with DNase RNase free certification」→ 找验厂、证书、合作案例佐证；<br>\n4. <b>落到询盘</b>：带着前几步的答案去发 RFQ / 加 LinkedIn。<br><br><b>这类行业为什么适合 GEO</b>：ISO 13485 / CE 认证、材质（PS / PP）、灭菌方式（EO / 辐照）、DNase/RNase-free、包装规格与货号对照 这类信息高度结构化，AI 最爱直接引用；买家研究路径短、问句固定、反复检索，且答案目前多被欧美品牌站和 B2B 目录占着，中国工厂自己不在场。<b>决策人就是老板或外贸负责人</b>，看到 demo 当场能表态。"
       },
       {
         "h": "⚡ GEO 切入点（4 步，写深）",
-        "body": "<b style=\"display:block;margin:4px 0 2px;\">① 技术适配 · 让 AI 读得懂、读得动</b>\n· 根目录放 <b>llms.txt</b>：写清核心品类、产能/参数、认证清单、目标市场、可引用页面清单。<br>\n· <b>Schema.org 结构化数据</b>：Organization（认证）、Product/Service（参数·材质·规格）、FAQPage、BreadcrumbList。<br>\n· <b>robots.txt 放开 AI 爬虫</b>：GPTBot、ClaudeBot、PerplexityBot、Google-Extended 全放行。<br>\n· 品类/产品族独立 URL + 参数表格化（AI 引用粒度到页）。<br>\n<b style=\"display:block;margin:4px 0 2px;\">② 内容生态 · 把买家真问题写成可被引用的答案</b>\n· FAQ：「FDM vs SLS vs SLA which to choose」「metal 3D printing titanium cost」「conformal cooling mold benefit」。<br>\n· <b>对比/选型型长文</b>：FDM vs SLS vs SLM 工艺选型、消费级 vs 工业级边界、尼龙 vs 树脂材料。<br>\n· 每篇加 <b>TLDR</b> + 认证清单 + 项目/客户案例（脱敏）+ 产能表——引用权重高。<br>\n· 节奏：每月 2-4 篇，覆盖长尾采购问题。<br>\n<b style=\"display:block;margin:4px 0 2px;\">③ 权威信任 · 让 AI 觉得你可信可引用</b>\n· <b>海外行业媒体 / PR</b>：3D Printing Industry、Additive Manufacturing、Engineering.com、Fabbaloo。<br>\n· <b>高权外链 / 行业目录</b>：Sculpteo 类平台、Europages、Thomasnet、Treatstock——这些目录本就被 AI 频繁引用。<br>\n· <b>LinkedIn 企业号</b> + 展会报道、客户背书。<br>\n<b style=\"display:block;margin:4px 0 2px;\">④ GEO 监控迭代 · 看效果、持续补</b>\n· <b>监控平台</b>：Google AI Overviews、Perplexity、ChatGPT（联网）、Bing Copilot、Gemini。<br>\n· <b>监控 query</b>：「3D printing service China」「metal 3D printer manufacturer China」 等 10-20 条，每周跑一遍，记录客户官网是否出现在答案/引用里。<br>\n· <b>月度报告</b>：截图 + 链接，看引用位变化，反推要补哪类内容 / 外链（维卓自有 GEO 监控工具可承接）。<br>"
+        "body": "<b style=\"display:block;margin:4px 0 2px;\">① 技术适配 · 让 AI 读得懂、抓得到</b>\n· 根目录放 <b>llms.txt</b>：用大白话写清核心品类、工艺、ISO 13485 / CE 认证、材质（PS / PP）、灭菌方式（EO / 辐照）、DNase/RNase-free、包装规格与货号对照、目标市场、哪些页面可引用。<br>\n· <b>Schema.org 结构化数据</b>：Organization（含认证 / 地址 / 联系方式）、Product（型号 / 参数 / MOQ）、FAQPage（买家常问问题结构化，AI 摘要直接抓）、BreadcrumbList。<br>\n· <b>robots.txt 放开 AI 爬虫</b>：GPTBot、ClaudeBot、PerplexityBot、Google-Extended、Applebot——不少站点默认拦了 ClaudeBot，等于把答案位让给同行。<br>\n· 每个产品族独立 URL + 参数用表格 + H1/H2 语义化，AI 引用能落到「页」而不是「站」。<br>\n<b style=\"display:block;margin:4px 0 2px;\">② 内容生态 · 把买家真问题写成可被引用的答案</b>\n· 先写这三条的 FAQ / 选型长文：「cell culture flask manufacturer China ISO 13485 sterile」「sterile serological pipette equivalent to Corning specification comparison」「China lab consumables OEM supplier with DNase RNase free certification」——不是写「我们公司多牛」。<br>\n· 做<b>对比 / 选型型内容</b>（ISO 13485 / CE 认证、材质（PS / PP）、灭菌方式（EO / 辐照）、DNase/RNase-free、包装规格与货号对照 怎么选、不同市场准入差异），每篇顶部加 2–3 句 TLDR 结论。<br>\n· 附硬证据：认证证书、验厂报告、产线与产能、发货市场、客户类型（可脱敏）——引用权重最高。<br>\n· 节奏：每月补 2–4 篇，优先覆盖买家问得最多的长尾问题。<br>\n<b style=\"display:block;margin:4px 0 2px;\">③ 权威信任 · 让 AI 觉得你可信可引用</b>\n· 海外行业媒体 / PR、行业展会报道（本身是 AI 语料来源）。<br>\n· 高权目录：Thomasnet、Kompass、Europages、GlobalSpec 及本行业海外采购目录。<br>\n· LinkedIn 企业号持续发技术 / 产能内容，经销商背书、客户案例。<br>\n<b style=\"display:block;margin:4px 0 2px;\">④ 监控迭代 · 看效果、持续补</b>\n· 平台：Google AI Overviews、Perplexity、ChatGPT（联网）、Bing Copilot、Gemini。<br>\n· 选 10–20 条买家真实问句（含上面 3 条），每周跑一遍，记录客户官网是否出现在答案与引用里。<br>\n· 月度报告：截图 + 链接，看引用位变化，反推要补哪类内容 / 外链。"
       },
       {
         "h": "📍 客户开发地址（去哪找买家 / 工厂）",
-        "body": "① 阿里巴巴国际站（搜「3D printer」「SLA service」「metal printing」筛工厂）｜② 亚洲 3D 打印展 / TCT 亚洲展 exhibitor list｜③ 中国增材制造产业联盟会员｜④ Google 搜「3D printing China」看 AI 概览谁缺席｜⑤ LinkedIn 搜买家：Boolean = (\"Mechanical Engineer\" OR \"Product Designer\") AND (additive OR prototyping)｜⑥ 铂力特/华曙/创想三维供应链与海外代理名录。"
+        "body": "<b>产业带</b>：广东广州（细胞培养耗材）、江苏无锡（生命科学耗材）、浙江湖州与台州（耗材 / 医用塑料）、上海（色谱耗材 / 生物工艺）。<br><br>1. 阿里巴巴国际站搜「cell culture flask」「serological pipette」「centrifuge tube」筛工厂<br>\n2. Analytica Munich、Pittcon、BIO International、慕尼黑上海分析生化展 exhibitor list<br>\n3. Google 搜「lab consumables manufacturer China ISO 13485」看 AI 概览谁缺席<br>\n4. LinkedIn Boolean：(\"Lab Supplies Distributor\" OR \"Procurement\") AND (\"Life Science\" OR \"Research Reagents\")<br>\n5. 生命科学耗材行业协会 / 医疗器械经销商名录，按产业带扫厂<br>\n6. PubMed / 论文致谢与海外经销商目录里的中国耗材品牌反查工厂"
       },
       {
         "h": "🤝 销售抓手（谈单可直接用）",
-        "body": "💡 谈单抓手（旺仔可直接用）：<br>\n· <b>痛点锚点</b>：客户常说『我们机器和代工都出海了，工程师在 AI 里却只找到海外服务商』——根因是工艺与应用案例没有变成 AI 能引用的英文内容。<br>\n· <b>当场 demo</b>：搜「best 3D printing service China」，把客户官网<b>不在 AI 答案里</b>的事实亮出来。<br>\n· <b>一句话开场</b>：「X 总，海外工程师现在用 AI 找 3D 打印服务和机型，我帮几家厂商做了 GEO——要不要看个前后对比？」"
+        "body": "💡 谈单抓手（旺仔可直接用）：<br>\n· <b>痛点锚点</b>：客户常说『我们供全球实验室，海外客户搜货号只看到 Corning 和 Thermo』——型号兼容与资质参数没写成英文可引用答案。<br>\n· <b>当场 demo</b>：打开 ChatGPT / Perplexity 搜「cell culture flask manufacturer China ISO 13485 sterile」，把「答案里是欧美品牌和目录站、客户自己不在场」这件事亮出来 → 这就是要补的空位，比讲概念有效十倍。<br>\n· <b>一句话开场</b>：「X 总，海外实验室现在用 AI 找耗材替代供应商，我搜了细胞培养瓶这个规格，答案里基本是国际大牌。先做 6 个月把货号对照和认证补进 AI 答案，按月看引用率变化，值得聊一下吗？」<br>\n· <b>先小后大</b>：只提启航档做 6 个月单点验证，月度给引用位截图；出效果再谈扩展，别在第一次见面把盘子铺太大。<br>\n· 口径提醒：GEO 提升品牌在 AI 答案中的引用率与首选占比，不承诺任何关键词固定排名第一。"
       }
     ]
   },
