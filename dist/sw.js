@@ -7,7 +7,8 @@
 // v93（2026-09-04）：HTML / JS（含 content.js）改为「网络优先」，手机端打开即见最新内容；
 //   图片等静态资源仍走 stale-while-revalidate（省流量、秒开）。
 //   旧版全部走 stale-while-revalidate，导致手机端每次打开先看旧缓存，内容"永远慢一天"。
-const CACHE = 'wz-desk-v138';  // v138 · 2026-11-16 按旺仔要求删除「理财知识」(finance) 模块：MODULES 入口、CONTENT.finance 数据、名人故事弹窗与 .fam-* CSS 一并移除；syncModuleOrder 清理本地残留 id；MODULES 剩 9 项
+// v139（2026-11-30）：「旺仔的饮食」新增第四类「高钾食物」——吃咸了排身体蓄水；列香蕉/橙子/土豆/菠菜/豆类/椰子水清单 + 钠钾平衡原理 + 肾功能/降压药安全边界；tag 改三大类→四大类
+const CACHE = 'wz-desk-v139';  // v139 · 2026-11-30 饮食模块新增高钾食物类；v138 · 2026-11-16 删除「理财知识」(finance) 模块
 
 // 需要「网络优先」的关键文件：内容/逻辑变了必须立刻生效
 const NETWORK_FIRST_RE = /(\/$|\/(index\.html|content\.js|en_practice\.js|manifest\.webmanifest)$)/;
