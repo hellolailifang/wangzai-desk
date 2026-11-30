@@ -269,7 +269,7 @@
   .ct-block{background:var(--card-bg);border-radius:12px;padding:11px 14px;margin-bottom:9px;box-shadow:var(--shadow-sm);}
   .ct-h{font-size:14.5px;font-weight:700;color:var(--ocean);margin-bottom:5px;}
   .ct-body{font-size:14.5px;line-height:1.7;color:#2b4a63;}
-  /* 开发方向 / 客户开发：GEO 切入点 ①②③④ 紧凑排版 */
+  /* 游泳技巧 / 心理学：课程与训练日紧凑排版 */
   .mod-overseas .ct-body,
   .mod-geo .ct-body{line-height:1.45;}
   /* 徒步路线图片画廊 */
@@ -298,12 +298,27 @@
   .ct-refresh:hover{background:var(--ocean-deep);}
   .ct-badge.live{background:#ffe3e3;color:#d6336c;border:1px solid #ffc9c9;}
 
-  /* 实时新闻列表 */
-  .news-list{display:flex;flex-direction:column;gap:8px;}
-  .news-item{display:block;background:var(--card-bg);border:1px solid rgba(72,202,228,.35);border-radius:10px;padding:9px 12px;text-decoration:none;transition:.15s;}
-  .news-item:hover{border-color:var(--ocean);box-shadow:var(--shadow-sm);transform:translateX(2px);}
-  .news-item .nt{font-size:14.5px;font-weight:700;color:var(--ocean-deep);line-height:1.4;}
-  .news-item .nm{font-size:12.5px;color:#7a9bb0;margin-top:3px;}
+  /* 运动装备墙：两组并排，iPhone 17 一屏放满（2 组 × 2 列 × 3 行） */
+  .gear-wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:4px;}
+  .gear-group{background:var(--card-bg);border:1px solid rgba(72,202,228,.28);border-radius:12px;padding:8px 8px 10px;box-shadow:var(--shadow-sm);min-width:0;}
+  .gear-gh{display:flex;flex-direction:column;gap:1px;margin-bottom:7px;}
+  .gear-gh b{font-size:13.5px;color:var(--ocean-deep);line-height:1.3;}
+  .gear-gh span{font-size:10.5px;color:#7a9bb0;line-height:1.3;}
+  .gear-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;grid-auto-rows:1fr;}
+  .gear-cell,.gear-add{position:relative;aspect-ratio:1/1;border-radius:9px;overflow:hidden;background:#eef5f9;border:1px dashed rgba(72,202,228,.45);}
+  .gear-cell img{width:100%;height:100%;object-fit:cover;display:block;}
+  .gear-del{position:absolute;top:3px;right:3px;width:19px;height:19px;line-height:17px;border:none;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:14px;font-weight:700;padding:0;cursor:pointer;}
+  .gear-add{display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;color:var(--ocean);transition:.15s;}
+  .gear-add:active{background:rgba(72,202,228,.18);}
+  .gear-add span{font-size:23px;line-height:1;font-weight:700;}
+  .gear-add small{font-size:10.5px;margin-top:2px;color:#5b87a3;}
+  .gear-add input{display:none;}
+  @media(max-width:360px){
+    .gear-wall{gap:6px;}
+    .gear-group{padding:6px;}
+    .gear-gh span{font-size:9.5px;}
+    .gear-add span{font-size:20px;}
+  }
 
   /* ===== 英语 听/说/单词 练习 ===== */
   .en-practice{margin-top:14px;display:flex;flex-direction:column;gap:14px;}
@@ -466,7 +481,6 @@
     .co-h b{font-size:15.5px;}
     .en-sec{border-radius:0;border-left:none;border-right:none;padding:12px;margin-bottom:8px;box-shadow:none;background:var(--card-bg);}
     .word-card,.en-target,.en-note,.en-line{border-radius:0;margin-left:0;margin-right:0;}
-    .news-item{border-radius:0;border-left:none;border-right:none;margin-bottom:0;border-bottom:1px solid rgba(72,202,228,.15);}
     .view-title{font-size:15px;margin:10px 12px 4px;}
     .mob-back{padding-left:12px;padding-right:12px;}
     /* 首页：紧凑流式布局，卡片撑满剩余高度，无顶/底留白；背景用千里阳光号壁纸 */
@@ -576,7 +590,6 @@ let DB = load();
 if(!DB.modules) DB.modules = {};
 if(!DB.startDate){ DB.startDate = todayStr(); save(DB); }
 if(!DB.contentMeta) DB.contentMeta = {};
-const LIVE = {};   // 运行时实时内容缓存（不写盘，刷新即重新获取）
 function dayNumber(){ // 从首次使用起算的天数（0 = 第1天）
   return Math.max(0, dayDiff(new Date(), new Date(DB.startDate + 'T00:00:00')));
 }
@@ -594,9 +607,9 @@ function dayOfYear(d){
 const MODULES = [
   {id:'english',  name:'英语学习',     en:'English Learning',     desc:'每日单词·表达', unit:'分钟', img:'assets/garp.webp',  char:'路飞', noCheckin:true},
   {id:'ai',       name:'AI课程',       en:'AI Course',             desc:'一课一练', unit:'课',   img:'assets/sanji.webp', char:'索隆', noCheckin:true},
-  {id:'geo',      name:'客户开发',en:'Client Development',desc:'中国企业客户清单', unit:'家', img:'assets/zoro.webp', char:'布鲁克', noCheckin:true},
-  {id:'overseas', name:'开发方向',     en:'Dev Direction',         desc:'GEO客户开发方向', unit:'类',  img:'assets/usopp.webp', char:'山治', noCheckin:true},
-  {id:'news',     name:'全球新闻热点', en:'Global News',           desc:'今日要闻', unit:'条',   img:'assets/ace.webp',    char:'娜美',  noCheckin:true},
+  {id:'geo',      name:'游泳技巧',     en:'Swimming Skills',      desc:'蛙泳·自由泳·蝶泳', unit:'练', img:'assets/zoro.webp', char:'布鲁克', noCheckin:true},
+  {id:'overseas', name:'心理学',       en:'Psychology 101',        desc:'从零学心理学', unit:'课',  img:'assets/usopp.webp', char:'山治', noCheckin:true},
+  {id:'news',     name:'运动装备',     en:'Gear Closet',           desc:'服装·配件 · 照片墙', unit:'件',   img:'assets/ace.webp',    char:'娜美',  noCheckin:true},
   {id:'social',   name:'社媒内容',     en:'Social Media',           desc:'小红书 · GEO日更', unit:'篇',   img:'assets/luffy.webp',   char:'乔巴', noCheckin:true},
   {id:'diet',     name:'旺仔的饮食',   en:"Wangzai's Diet",        desc:'减脂 · 食物红宝书', unit:'餐',   img:'assets/chopper.webp', char:'罗宾',  noCheckin:true},
   {id:'overview', name:'今日航海总览', en:"Today's Overview",      unit:'',     img:null,                  char:'🧭', noCheckin:true},
@@ -1148,12 +1161,14 @@ function overseasNavHTML(arr, idx, moduleId='overseas'){
   const items = arr.map((e,i)=>{
     const sub = e.short || ('Day '+(i+1));
     const cls = ['ov-item', i===idx?'on':''].filter(Boolean).join(' ');
-    return `<button type="button" class="${cls}" data-oi="${i}">Day ${i+1}<span class="ov-d">${sub}</span></button>`;
+    const no = moduleId==='overseas' ? `第${i+1}课` : `Day ${i+1}`;
+    return `<button type="button" class="${cls}" data-oi="${i}">${no}<span class="ov-d">${sub}</span></button>`;
   }).join('');
-  const title = moduleId==='geo' ? `🗂 客户开发 · 共 ${arr.length} 个方向` : `🗂 开发方向 · 共 ${arr.length} 个方向`;
-  const tip = moduleId==='geo' ? '点选查看每日客户开发方向' : '点选查看每日方向';
+  const title = moduleId==='geo' ? `🏊 游泳技巧 · ${arr.length} 个训练日` : `📚 心理学入门 · ${arr.length} 课`;
+  const tip = moduleId==='geo' ? '周二 / 四 / 六 / 日，点选看当天训练' : '2027 从基础开始，点选看课程';
+  const en = moduleId==='geo' ? 'Training Days' : 'Lessons';
   return `<div class="ov-nav">
-    <div class="ov-h">${title}<span class="en-sm">Directions</span><span class="ov-tip">${tip}</span></div>
+    <div class="ov-h">${title}<span class="en-sm">${en}</span><span class="ov-tip">${tip}</span></div>
     <div class="ov-list">${items}</div>
   </div>`;
 }
@@ -1162,7 +1177,6 @@ function contentIdx(id, arr){
   const meta = DB.contentMeta[id] || {};
   const manualPick = (typeof meta.pick==='number' && isTodayISO(meta.updated)) ? meta.pick : null;
   if(manualPick !== null) return manualPick % arr.length;
-  if(id==='news' && meta.live) return 0;
   // 社媒内容：每篇带「计划发布日 date」，默认显示到今天为止最新的一篇；
   // 休息/长假前会一次性备好后面几天，那些篇目可在详情页的篇目条里提前预览（做主图用）
   if(id==='social') return socialIdx(arr);
@@ -1189,11 +1203,7 @@ function routeGalleryHTML(e){
 function todayContent(id){
   const m = MODULES.find(x=>x.id===id);
   const meta = DB.contentMeta[id] || {};
-  // 新闻优先使用实时获取的内容（若当日已成功拉取）
-  let arr = (typeof CONTENT!=='undefined' && CONTENT[id]) ? CONTENT[id] : null;
-  if(id==='news' && LIVE.news && DB.contentMeta.news && DB.contentMeta.news.live){
-    arr = LIVE.news;
-  }
+  const arr = (typeof CONTENT!=='undefined' && CONTENT[id]) ? CONTENT[id] : null;
   if(!arr || !arr.length) return '';
   const idx = contentIdx(id, arr);
   const e = arr[idx];
@@ -1224,22 +1234,23 @@ function todayContent(id){
       <div class="ct-body">${fb.body||''}</div>
     </div>`;
   }
-  const blocks = rawBlocks.length>1 ? (mainBlocks + extra + gallery + firstBlock) : firstBlock;
-  const lbl = (id==='english')
+  // 运动装备的装备墙是主要内容，放最前面；其余模块第一个 block 仍是提示，挪到最后
+  const blocks = rawBlocks.length>1
+    ? (id==='news' ? (firstBlock + mainBlocks + extra + gallery) : (mainBlocks + extra + gallery + firstBlock))
+    : firstBlock;
+  const lbl = (id==='english' || id==='overseas')
     ? `第 ${Math.min(idx+1,arr.length)} / ${arr.length} 课`
     : (id==='social')
       ? `Day ${e.day!=null?e.day:(idx+1)}`
-      : `第 ${idx+1} / ${arr.length} 天`;
-  // 更新时间 / 实时标识
-  const isLive = (id==='news' && meta.live);
+      : (id==='news')
+        ? `我的私人装备墙`
+        : `第 ${idx+1} / ${arr.length} 天`;
   const upd = meta.updated ? new Date(meta.updated).toLocaleString('zh-CN',{hour12:false}) : todayStr();
-  const freshBadge = isLive
-    ? `<span class="ct-badge live">🔴 实时<span class="en-sm">Live</span> · ${e.tag||'今日热点'}</span>`
-    : `<span class="ct-badge">${e.tag||''} ｜ ${lbl}</span>`;
-  const updTip = isLive
-    ? `实时拉取于<span class="en-sm">Fetched at</span> ${upd}`
-    : (id==='social')
-      ? socialDateTip(e)          // 日更内容按计划发布日走，不用「换一批」打乱顺序
+  const freshBadge = `<span class="ct-badge">${e.tag||''} ｜ ${lbl}</span>`;
+  const updTip = (id==='social')
+    ? socialDateTip(e)          // 日更内容按计划发布日走，不用「换一批」打乱顺序
+    : (id==='news')
+      ? `照片只存在你手机本地<span class="en-sm">Stored on this device</span> · 不上传服务器`
       : `更新于<span class="en-sm">Updated</span> ${upd} · <span class="ct-refresh" id="ctRefresh">🔄 换一批<span class="en-sm">Refresh</span></span>`;
   const nav = (id==='social') ? socialNavHTML(arr, idx) : (id==='overseas' || id==='geo') ? overseasNavHTML(arr, idx, id) : '';
   return `
@@ -1257,6 +1268,95 @@ function todayContent(id){
 }
 function m_name(id){ const m=MODULES.find(x=>x.id===id); return m?m.name:''; }
 
+/* ============ 运动装备墙：照片只存本机 localStorage ============ */
+const GEAR_KEY='wz_gear_photos_v1';
+const GEAR_GROUPS=[
+  {k:'clothing', t:'👕 服装类', hint:'泳衣 / 泳帽 / 泳镜 / 训练服'},
+  {k:'accessory', t:'🧰 配件类', hint:'浮板 / 手蹼 / 脚蹼 / 泳包'}
+];
+function gearPhotos(){
+  const blank={clothing:[], accessory:[]};
+  try{
+    const d=JSON.parse(localStorage.getItem(GEAR_KEY)||'null');
+    return (d && typeof d==='object') ? Object.assign(blank,d) : blank;
+  }catch(e){ return blank; }
+}
+function gearSave(d){
+  try{ localStorage.setItem(GEAR_KEY,JSON.stringify(d)); return true; }
+  catch(e){ alert('手机本地存储满了，先删几张旧照片再上传。'); return false; }
+}
+function gearWallHTML(){
+  const d=gearPhotos();
+  return `<div class="gear-wall">${GEAR_GROUPS.map(g=>{
+    const list=d[g.k]||[];
+    const cells=list.map((src,i)=>
+      `<div class="gear-cell"><img src="${src}" alt="${g.t}照片${i+1}"><button type="button" class="gear-del" data-gear-del="${g.k}" data-i="${i}" aria-label="删除照片">×</button></div>`
+    ).join('');
+    // 满 6 张时不再显示 ＋，避免多出第 7 格把 2×3 撑成 2×4、超出一屏
+    const plus=list.length>=6 ? '' : `<label class="gear-add"><span>＋</span><small>上传</small><input type="file" accept="image/*" data-gear-input="${g.k}"></label>`;
+    return `<section class="gear-group"><div class="gear-gh"><b>${g.t}</b><span>${g.hint}</span></div><div class="gear-grid">${cells}${plus}</div></section>`;
+  }).join('')}</div>`;
+}
+function compressGearImage(file,max,cb){
+  const r=new FileReader();
+  r.onload=()=>{
+    const img=new Image();
+    img.onload=()=>{
+      const s=Math.min(1,max/Math.max(img.width,img.height));
+      const c=document.createElement('canvas');
+      c.width=Math.max(1,Math.round(img.width*s));
+      c.height=Math.max(1,Math.round(img.height*s));
+      c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+      cb(c.toDataURL('image/jpeg',0.72));
+    };
+    img.onerror=()=>alert('这张图读不出来，换一张试试。');
+    img.src=r.result;
+  };
+  r.onerror=()=>alert('读取照片失败，换一张试试。');
+  r.readAsDataURL(file);
+}
+function renderGearWall(){
+  const box=document.getElementById('gearWall');
+  if(!box) return;
+  box.innerHTML=gearWallHTML();
+  box.querySelectorAll('[data-gear-input]').forEach(inp=>{
+    inp.addEventListener('change',()=>{
+      const f=inp.files && inp.files[0];
+      if(!f) return;
+      compressGearImage(f,560,url=>{
+        const k=inp.dataset.gearInput;
+        const d=gearPhotos();
+        if(!d[k]) d[k]=[];
+        if(d[k].length>=6){ alert('每组最多 6 张，先删掉一张再上传。'); return; }
+        d[k].push(url);
+        if(gearSave(d)) renderGearWall();
+      });
+      inp.value='';
+    });
+  });
+  box.querySelectorAll('[data-gear-del]').forEach(btn=>{
+    btn.addEventListener('click',e=>{
+      e.stopPropagation();
+      const k=btn.dataset.gearDel, i=parseInt(btn.dataset.i,10);
+      const d=gearPhotos();
+      if(!d[k] || !d[k][i]) return;
+      d[k].splice(i,1);
+      if(gearSave(d)) renderGearWall();
+    });
+  });
+  let timer=null;
+  const clear=()=>{ if(timer){ clearTimeout(timer); timer=null; } };
+  box.querySelectorAll('.gear-cell').forEach(cell=>{
+    const start=()=>{ clear(); timer=setTimeout(()=>{ const b=cell.querySelector('[data-gear-del]'); if(b) b.click(); },650); };
+    cell.addEventListener('touchstart',start,{passive:true});
+    cell.addEventListener('touchend',clear);
+    cell.addEventListener('touchcancel',clear);
+    cell.addEventListener('mousedown',start);
+    cell.addEventListener('mouseup',clear);
+    cell.addEventListener('mouseleave',clear);
+  });
+}
+
 /* ============ 内容实时更新 ============ */
 function refreshContent(id){
   const arr = (typeof CONTENT!=='undefined' && CONTENT[id]) ? CONTENT[id] : null;
@@ -1270,32 +1370,6 @@ function refreshContent(id){
   try { save(DB); } catch(e){ /* 离线时 localStorage 偶尔满，UI 已更新不影响使用 */ }
   openModule(id);
 }
-async function fetchNewsLive(id){
-  if(!DB.contentMeta[id]) DB.contentMeta[id] = {};
-  const meta = DB.contentMeta[id];
-  try{
-    const feed = 'https://feeds.bbci.co.uk/zhongwen/simp/rss.xml';
-    const api = 'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(feed);
-    const r = await fetch(api, {cache:'no-store'});
-    const j = await r.json();
-    if(!j || j.status!=='ok' || !j.items || !j.items.length) throw new Error('empty');
-    const items = j.items.slice(0,8).map(it=>{
-      const desc = (it.description||'').replace(/<[^>]+>/g,'').trim().slice(0,140);
-      const pub = it.pubDate ? new Date(it.pubDate).toLocaleString('zh-CN',{hour12:false}) : '';
-      return `<a class="news-item" href="${it.link}" target="_blank" rel="noopener"><div class="nt">${it.title}</div>${pub?`<div class="nm">${pub}</div>`:''}${desc?`<div class="nm">${desc}</div>`:''}</a>`;
-    }).join('');
-    LIVE.news = [{title:'今日全球热点（实时）', tag:'实时更新', blocks:[
-      {h:'实时头条（来源：BBC 中文 · 点击跳转原文）', body:`<div class="news-list">${items}</div>`}
-    ]}];
-    meta.live = true; meta.updated = new Date().toISOString(); meta.pick = 0;
-    save(DB);
-    return true;
-  }catch(err){
-    meta.live = false; meta.updated = new Date().toISOString(); save(DB);
-    return false;
-  }
-}
-
 /* ============ 英语学习：听力 / 口语 / 单词 交互 ============ */
 let _voices=[];
 function _loadVoices(){ if('speechSynthesis' in window) _voices=window.speechSynthesis.getVoices(); }
@@ -1448,8 +1522,7 @@ function stripHtml(html){
 }
 function getTodayEntry(id){
   const m=MODULES.find(x=>x.id===id);
-  let arr=(typeof CONTENT!=='undefined' && CONTENT[id])?CONTENT[id]:null;
-  if(id==='news' && LIVE.news && DB.contentMeta.news && DB.contentMeta.news.live) arr=LIVE.news;
+  const arr=(typeof CONTENT!=='undefined' && CONTENT[id])?CONTENT[id]:null;
   if(!arr||!arr.length) return null;
   // 与详情页共用 contentIdx，保证总览显示的条目 = 点进去看到的条目
   const idx=contentIdx(id, arr);
@@ -1547,6 +1620,8 @@ function openModule(id){
     ${todayContent(id)}
   `;
 
+  if(id==='news') renderGearWall();
+
   if(!m.noCheckin){
     const cb=$('#checkBtn');
     if(cb) cb.onclick=()=>{ toggleCheckin(id); openModule(id); };
@@ -1565,7 +1640,7 @@ function openModule(id){
       if(nv && nv.scrollIntoView) nv.scrollIntoView({behavior:'smooth', block:'start'});
     });
   });
-  // 开发方向 / 客户开发模块：Day1–Day7 篇目导航（可点选查看每日方向，前后一目了然）
+  // 游泳技巧 / 心理学：训练日与课程导航（点选即可切换）
   content.querySelectorAll('.ov-item').forEach(btn=>{
     btn.addEventListener('click',()=>{
       const i = parseInt(btn.dataset.oi,10);
@@ -1584,24 +1659,13 @@ function openModule(id){
     try {
       rb.style.pointerEvents='none';
       rb.textContent='⏳ 换取中…';
-      if(id==='news'){
-        rb.textContent='⏳ 正在获取实时新闻…';
-        const ok = await fetchNewsLive(id);
-        refreshContent(id);
-        if(!ok) alert('实时获取失败（可能网络受限），已为你保留精选热点库。\nLive fetch failed (network limited); kept curated hotspots.');
-      } else {
-        refreshContent(id);
-      }
+      refreshContent(id);
     } catch(err) {
       rb.style.pointerEvents='';
       rb.textContent='🔄 换一批 Refresh';
       alert('刷新失败：'+(err.message||err)+'\n请尝试刷新整个页面。\nRefresh failed: '+(err.message||err));
     }
   };
-  // 新闻：每次打开若未实时拉取过，则自动尝试一次
-  if(id==='news' && !(DB.contentMeta.news && DB.contentMeta.news.live)){
-    fetchNewsLive(id).then(ok=>{ if(ok && $('#ctRefresh')) openModule(id); }).catch(()=>{});
-  }
   if(id==='english'){
     const ep = (typeof CONTENT!=='undefined' && CONTENT.english) ? CONTENT.english : null;
     const eIdx = ep ? contentIdx('english', ep) : 0;
