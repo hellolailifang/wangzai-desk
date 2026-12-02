@@ -245,7 +245,7 @@
   .ct-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;}
   .ct-head h4{font-size:16.5px;color:var(--ocean-deep);}
   .ct-badge{font-size:12.5px;color:var(--ocean);background:rgba(72,202,228,.16);padding:3px 10px;border-radius:20px;white-space:nowrap;}
-  /* 社媒模块 · 篇目导航（可提前预览备好的未来篇目） */
+  /* 个人标签模块 · 周计划导航（可提前预览后续周的方向） */
   .social-nav{background:linear-gradient(135deg,rgba(72,202,228,.10),rgba(202,240,248,.45));border:1px solid rgba(72,202,228,.4);border-radius:12px;padding:10px 12px;margin-bottom:12px;}
   .sn-h{font-size:13px;color:var(--ocean-deep);font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;}
   .sn-tip{font-size:11.5px;font-weight:600;color:#0a7d5a;background:rgba(16,185,129,.15);padding:2px 8px;border-radius:20px;}
@@ -298,26 +298,29 @@
   .ct-refresh:hover{background:var(--ocean-deep);}
   .ct-badge.live{background:#ffe3e3;color:#d6336c;border:1px solid #ffc9c9;}
 
-  /* 运动装备墙：两组并排，iPhone 17 一屏放满（2 组 × 2 列 × 3 行） */
-  .gear-wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:4px;}
+  /* 运动装备墙：两组上下排列，每组内网格自适应照片数量 + 一个「＋」按钮 */
+  .gear-wall{display:flex;flex-direction:column;gap:10px;margin-top:4px;}
   .gear-group{background:var(--card-bg);border:1px solid rgba(72,202,228,.28);border-radius:12px;padding:8px 8px 10px;box-shadow:var(--shadow-sm);min-width:0;}
   .gear-gh{display:flex;flex-direction:column;gap:1px;margin-bottom:7px;}
   .gear-gh b{font-size:13.5px;color:var(--ocean-deep);line-height:1.3;}
   .gear-gh span{font-size:10.5px;color:#7a9bb0;line-height:1.3;}
-  .gear-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;grid-auto-rows:1fr;}
+  /* 上下排列后每组占整行，用 4 列保持原来的紧凑密度；50 张也不至于拉成长龙 */
+  .gear-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;grid-auto-rows:1fr;}
   .gear-cell,.gear-add{position:relative;aspect-ratio:1/1;border-radius:9px;overflow:hidden;background:#eef5f9;border:1px dashed rgba(72,202,228,.45);}
   .gear-cell img{width:100%;height:100%;object-fit:cover;display:block;}
   .gear-del{position:absolute;top:3px;right:3px;width:19px;height:19px;line-height:17px;border:none;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:14px;font-weight:700;padding:0;cursor:pointer;}
   .gear-add{display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;color:var(--ocean);transition:.15s;}
   .gear-add:active{background:rgba(72,202,228,.18);}
-  .gear-add span{font-size:23px;line-height:1;font-weight:700;}
-  .gear-add small{font-size:10.5px;margin-top:2px;color:#5b87a3;}
+  .gear-add span{font-size:20px;line-height:1;font-weight:700;}
+  .gear-add small{font-size:9.5px;margin-top:1px;color:#5b87a3;white-space:nowrap;}
   .gear-add input{display:none;}
   @media(max-width:360px){
     .gear-wall{gap:6px;}
     .gear-group{padding:6px;}
     .gear-gh span{font-size:9.5px;}
-    .gear-add span{font-size:20px;}
+    .gear-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;}
+    .gear-add span{font-size:18px;}
+    .gear-add small{font-size:9px;}
   }
 
   /* ===== 英语 听/说/单词 练习 ===== */
@@ -610,7 +613,7 @@ const MODULES = [
   {id:'geo',      name:'游泳技巧',     en:'Swimming Skills',      desc:'蛙泳·自由泳·蝶泳', unit:'练', img:'assets/zoro.webp', char:'布鲁克', noCheckin:true},
   {id:'overseas', name:'心理学',       en:'Psychology 101',        desc:'从零学心理学', unit:'课',  img:'assets/usopp.webp', char:'山治', noCheckin:true},
   {id:'news',     name:'运动装备',     en:'Gear Closet',           desc:'服装·配件 · 照片墙', unit:'件',   img:'assets/ace.webp',    char:'娜美',  noCheckin:true},
-  {id:'social',   name:'社媒内容',     en:'Social Media',           desc:'小红书 · GEO日更', unit:'篇',   img:'assets/luffy.webp',   char:'乔巴', noCheckin:true},
+  {id:'social',   name:'个人标签',     en:'Personal Brand',          desc:'朋友圈 · 立人设', unit:'条',   img:'assets/luffy.webp',   char:'乔巴', noCheckin:true},
   {id:'diet',     name:'旺仔的饮食',   en:"Wangzai's Diet",        desc:'减脂 · 食物红宝书', unit:'餐',   img:'assets/chopper.webp', char:'罗宾',  noCheckin:true},
   {id:'overview', name:'今日航海总览', en:"Today's Overview",      unit:'',     img:null,                  char:'🧭', noCheckin:true},
   {id:'travel',   name:'全球徒步路线', en:'World Hiking Routes',   desc:'路线推荐', unit:'route', img:'assets/sabo.webp', char:'甚平',  noCheckin:true},
@@ -1116,10 +1119,10 @@ function renderHomeQuote(){
 }
 
 /* ============ 模块详情 ============ */
-/* ============ 社媒内容：按「计划发布日」定位 + 篇目导航 ============ */
+/* ============ 个人标签：按周定位 + 周计划导航（朋友圈立人设方向） ============ */
 const WD = ['周日','周一','周二','周三','周四','周五','周六'];
 function dateOfEntry(e){ return e && e.date ? String(e.date).slice(0,10) : ''; }
-// 默认显示「到今天为止最新的一篇」；备好的未来篇目不会自动跳过去
+// 默认显示「到今天为止最新的一周」；备好的未来周不会自动跳过去
 function socialIdx(arr){
   const t = todayStr();
   let idx = -1;
@@ -1136,13 +1139,13 @@ function socialNavHTML(arr, idx){
     const d = dateOfEntry(e);
     const wd = d ? WD[new Date(d+'T00:00:00').getDay()] : '';
     const st = !d ? '' : (d===t ? '今天' : (d<t ? '已发' : '待发'));
-    const label = (e.day!=null) ? ('Day '+e.day) : String(e.title||'').replace(' · 社媒内容','');
+    const label = (e.day!=null) ? ('第 '+e.day+' 周') : String(e.title||'').replace(' · 个人标签','');
     const cls = ['sn-item', i===idx?'on':'', (d&&d>t)?'future':''].filter(Boolean).join(' ');
     return `<button type="button" class="${cls}" data-si="${i}">${label}<span class="sn-d">${d?d.slice(5).replace('-','/')+' '+wd:''}${st?' · '+st:''}</span></button>`;
   }).join('');
   const future = arr.filter(e=>{ const d=dateOfEntry(e); return d && d>t; }).length;
   return `<div class="social-nav">
-    <div class="sn-h">📅 篇目 · 共 ${arr.length} 篇${future?`<span class="sn-tip">已备好 ${future} 篇待发，可提前做图</span>`:''}<span class="en-sm">Episodes</span></div>
+    <div class="sn-h">📅 人设周计划 · 共 ${arr.length} 周${future?`<span class="sn-tip">已备好 ${future} 周方向，每周发 2–3 条</span>`:''}<span class="en-sm">Weekly Plan</span></div>
     <div class="sn-list">${items}</div>
   </div>`;
 }
@@ -1152,9 +1155,9 @@ function socialDateTip(e){
   const t = todayStr();
   const wd = WD[new Date(d+'T00:00:00').getDay()];
   const md = d.slice(5).replace('-','/');
-  if(d === t) return `计划发布<span class="en-sm">Scheduled</span> ${md} ${wd} · 今天`;
-  if(d > t)  return `计划发布<span class="en-sm">Scheduled</span> ${md} ${wd} · 提前备好，可先做主图`;
-  return `计划发布<span class="en-sm">Scheduled</span> ${md} ${wd}`;
+  if(d === t) return `本周方向<span class="en-sm">This Week</span> ${md} ${wd} · 本周发 2–3 条`;
+  if(d > t)  return `本周方向<span class="en-sm">Upcoming</span> ${md} ${wd} · 提前看，照着发`;
+  return `本周方向<span class="en-sm">Week Of</span> ${md} ${wd}`;
 }
 function overseasNavHTML(arr, idx, moduleId='overseas'){
   if(!arr || arr.length < 2) return '';
@@ -1177,8 +1180,8 @@ function contentIdx(id, arr){
   const meta = DB.contentMeta[id] || {};
   const manualPick = (typeof meta.pick==='number' && isTodayISO(meta.updated)) ? meta.pick : null;
   if(manualPick !== null) return manualPick % arr.length;
-  // 社媒内容：每篇带「计划发布日 date」，默认显示到今天为止最新的一篇；
-  // 休息/长假前会一次性备好后面几天，那些篇目可在详情页的篇目条里提前预览（做主图用）
+  // 个人标签：每周带「date」，默认显示到今天为止最新的一周；
+  // 后续几周的方向可在详情页的周计划条里提前预览
   if(id==='social') return socialIdx(arr);
   // 饮食：8 周减脂计划，从「计划起始日」起按顺序走完 56 天（不能走 dateIndex，否则起点随机、阶段对不上）
   if(id==='diet'){
@@ -1241,7 +1244,7 @@ function todayContent(id){
   const lbl = (id==='english' || id==='overseas')
     ? `第 ${Math.min(idx+1,arr.length)} / ${arr.length} 课`
     : (id==='social')
-      ? `Day ${e.day!=null?e.day:(idx+1)}`
+      ? `第 ${e.day!=null?e.day:(idx+1)} 周`
       : (id==='news')
         ? `我的私人装备墙`
         : `第 ${idx+1} / ${arr.length} 天`;
@@ -1292,8 +1295,8 @@ function gearWallHTML(){
     const cells=list.map((src,i)=>
       `<div class="gear-cell"><img src="${src}" alt="${g.t}照片${i+1}"><button type="button" class="gear-del" data-gear-del="${g.k}" data-i="${i}" aria-label="删除照片">×</button></div>`
     ).join('');
-    // 满 6 张时不再显示 ＋，避免多出第 7 格把 2×3 撑成 2×4、超出一屏
-    const plus=list.length>=6 ? '' : `<label class="gear-add"><span>＋</span><small>上传</small><input type="file" accept="image/*" data-gear-input="${g.k}"></label>`;
+    // 上限 50 张；只渲染已上传照片 + 一个「＋」按钮，不铺空格子，界面始终干净
+    const plus=list.length>=50 ? '' : `<label class="gear-add"><span>＋</span><small>${list.length?`${list.length}/50`:'上传'}</small><input type="file" accept="image/*" data-gear-input="${g.k}"></label>`;
     return `<section class="gear-group"><div class="gear-gh"><b>${g.t}</b><span>${g.hint}</span></div><div class="gear-grid">${cells}${plus}</div></section>`;
   }).join('')}</div>`;
 }
@@ -1327,7 +1330,7 @@ function renderGearWall(){
         const k=inp.dataset.gearInput;
         const d=gearPhotos();
         if(!d[k]) d[k]=[];
-        if(d[k].length>=6){ alert('每组最多 6 张，先删掉一张再上传。'); return; }
+        if(d[k].length>=50){ alert('每组最多 50 张，先删掉一张再上传。'); return; }
         d[k].push(url);
         if(gearSave(d)) renderGearWall();
       });
@@ -1626,7 +1629,7 @@ function openModule(id){
     const cb=$('#checkBtn');
     if(cb) cb.onclick=()=>{ toggleCheckin(id); openModule(id); };
   }
-  // 社媒模块：篇目导航（可提前查看已备好的未来篇目，方便先做主图）
+  // 个人标签模块：周计划导航（可提前查看后续周的方向）
   content.querySelectorAll('.sn-item').forEach(btn=>{
     btn.addEventListener('click',()=>{
       const i = parseInt(btn.dataset.si,10);
