@@ -7,3 +7,4 @@ outputs/
 *.bak*
 *.dietbak
 *.newsbak
+__pycache__/
